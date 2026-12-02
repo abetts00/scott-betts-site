@@ -1,27 +1,27 @@
-ELLA JO 2026-11-29 race 2
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=NFLD&date=20261129&race=2&cardid=6&key=edd01d62e8d6aed659a53e8924cf478f&source=stable
+PUNCHIN PREACHER 2026-12-01 race 8
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=NFLD&date=20261201&race=8&cardid=6&key=fc7a170fff3ecf7ec5cc947f91815bdf&source=stable
 
-Race #2 at Northfield Park on November 29th, 2026
-Northfield Park - November 29th, 2026 - Race #2 - Late Betting
-Purchase the video replay of this race (TrackMaster Race Replays account required)
+Race #8 at Northfield Park on December 1st, 2026
+Northfield Park - December 1st, 2026 - Race #8 - Late Betting
+No video replay for this race available
 Distance
 1 mile
 Gait
-Pace
+Trot
 Purse
-$14,000
+$9,200
 Class
-FM22500CLO
+15000CLNW2
 CR
-84
+72
 Off Time
-6:34 PM
+8:47 PM
 Condition
-Sloppy
+Fast
 Temp
-46
+36
 Variant
-0
+-4
 P#
 Horse
 PP
@@ -45,180 +45,169 @@ Pace 2
 Pace 3
 Pace 4
 2
-Downthejerseyshore
+Rubys Creme Brulee
 2
 1-1¼
 1-1¼
 1-1½
-1-3½
-1-5½
-1:54.0
-28.3
-*1.20
-L
+1-1¾
+1-1½
+1:59.3
+30.3
+*0.90
 Merriman, Aaron
-Presto, Brandon
-$32,625
-85
-84
-76
-81
-99
-9
-Ella Jo
-[9
-4-4
-5-7¼
-3-4½°°
-3-5
-2-5½
-1:55.0
-28.4
-8.10
-L
-Widger, Samuel
-Betts, Scott
-$58,000
-81
-70
-64
-93
-96
-4
-Beach Babe Hanover
-4
-6-6½
-6-8½
-6-6°
-4-6¼
-3-6¼
-1:55.1
-28.3
-2.60
-L
-Irvine, Justin
-Schillaci, Samuel
-79
-58
+Hochstetler, John
+$25,500
 68
-91
-98
-5
-Rockin Bambi
-5
+74
+67
+62
+68
+4
+Sweetness N Light
+4
 2-1¼
 2-1¼
 2-1½
-2-3½
-4-6½
-1:55.1
-29.3
-4.10
+2-1¾
+2-1½
+1:59.4
+30.3
+8.70
 L
-Rhoades, Braiden
-Stein, Craig
-78
-79
-76
-80
-79
-3
-Jk My Girl
-3
-5-5¼
-4-6¼°
-4-5°
-5-6¾
-5-7¼
-1:55.2
-29.0
-37.50
-L
-Smithpeters, Sean
-Smithpeters, Sean
-78
-64
-72
-86
-90
-7
-Mt Camas
-7
-8-9
-8-11¼
-8-9¾
-7-13¾
-6-13½
-1:56.3
-29.2
-45.10
-L
-Tharps, Devon
-Hagerman, Herman
-74
-50
-69
-89
-86
-1
-Betterdoubledown
-1
-3-2¾
-3-5¼
-5-5½
-6-12¾
-7-15
-1:57.0
-30.2
-7.40
-L
-Noble, Daniel
-Deyermand, Cory
-$58,000
-70
-73
+Angus, Tyler
+Miller, Jacob
+$25,500
 66
-80
+69
+67
 61
+68
 6
-Bad Girls Racing
+Special Credit
 6
-7-7¾
-7-10
-7-8½
-8-16¼
-8-20½
-1:58.0
-31.0
-56.80
-L
-Ebersole, Logan
-Miller, Brian
+3-3
+4-3¾
+3-4½
+3-5¼
+3-3¾
+2:00.2
+30.2
+11.90
+Thompson, Jason
+Driver, Timothy
+$25,500
 65
-54
-67
-88
-52
-8
-Survivin Fire
-8
-9-10½
-9-13¼
-9-11¾
-9-18¼
-9-22¾
-1:58.3
-30.4
-62.70
+62
+65
+60
+72
+1
+Punchin Preacher
+1
+xip7-12
+7-14¼
+6-7¾°°
+4-6¾
+4-4¼
+2:00.2
+29.4
+1.60
 L
-Holmes, Daniel
-Davis, Lorie
-$58,000
-64
-44
-67
-90
+†
+Noble, Daniel
+Betts, Scott
+$22,500
+63
+26
+58
+88
+82
+9
+Dj's Lukas
+[9
+4-4½
+5-5¾
+4-6½
+5-8¼
+5-9¼
+2:01.2
+31.1
+61.80
+L
+†
+Miller, Emanuel
+Chupp, Marion
+$22,500
+59
 57
+63
+60
+58
+5
+Eighty Plus Eighty
+5
+6-6
+6-8¼
+7-8¾
+6-10¾
+6-11
+2:01.4
+31.0
+49.40
+Ebersole, Logan
+Miller, David
+$18,750
+57
+50
+58
+60
+59
+7
+Shesaflashphoto
+7
+5-4½°
+3-1¼°
+5-7°
+7-18¾
+7-25
+2:04.3
+34.1
+35.10
+L
+Ciocca, John Jr
+Hershberger, Levi
+$18,000
+44
+57
+82
+40
+3
+Ivy's Legacy
+3
+x8-22
+x8-ds
+8-ds
+8-ds
+8-ds
+13.40
+†
+Sugg, Kurt
+Sugg, Kurt
+$25,500
+8
+Dublins Delilah
+x8x
+x9-32
+x9-ds
+9-ds
+9-ds
+9-ds
+33.30
+†
+Irvine, Justin
+Yoder, Joseph
+$25,500
 1st Call
 2nd Call
 3rd Call
@@ -228,17 +217,17 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-28.1
-57.1
-1:25.2
-1:54.0
+29.2
+59.2
+1:29.0
+1:59.3
 Splits
-28.1
-29.0
-28.1
-28.3
+29.2
+30.0
+29.3
+30.3
 Winner
-#2 Downthejerseyshore (4, M, Downbytheseaside - Gravity - Dragon Again)
+#2 Rubys Creme Brulee (3, M, Volstead - Wendy's Girl - Lucky Chucky)
 Scratches
 None
 P#
@@ -247,27 +236,27 @@ Win
 Place
 Show
 2
-Downthejerseyshore
-4.40
-2.80
+Rubys Creme Brulee
+3.80
+2.60
 2.10
-9
-Ella Jo
-8.80
-3.20
 4
-Beach Babe Hanover
-2.20
-WPS Pool $11,316
+Sweetness N Light
+8.80
+5.20
+6
+Special Credit
+3.80
+WPS Pool $9,351
 Wager
 Payoff
 Pool
 Exacta
-(2/9 $13.10)
-$15,759
+(2/4 $10.60)
+$13,673
 Trifecta
-(2/9/4 $36.00)
-$24,749
-Daily Double
-(2/2 $4.90)
-$7,615
+(2/4/6 $56.80)
+$14,964
+20 Cent Superfecta
+(2/4/6/1 $48.48)
+$13,015
