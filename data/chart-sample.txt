@@ -1,27 +1,27 @@
-PUNCHIN PREACHER 2026-12-01 race 8
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=NFLD&date=20261201&race=8&cardid=6&key=fc7a170fff3ecf7ec5cc947f91815bdf&source=stable
+EMERALD'S LEGACY 2026-12-03 race 3
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261203&race=3&cardid=5&key=e28561f737dcae9bfbd3254d5115555c&source=stable
 
-Race #8 at Northfield Park on December 1st, 2026
-Northfield Park - December 1st, 2026 - Race #8 - Late Betting
+Race #3 at The Meadows on December 3rd, 2026
+The Meadows - December 3rd, 2026 - Race #3 - Early Betting
 No video replay for this race available
 Distance
 1 mile
 Gait
 Trot
 Purse
-$9,200
+$20,000
 Class
-15000CLNW2
+OPEN HCP
 CR
-72
+92
 Off Time
-8:47 PM
+6:05 PM
 Condition
 Fast
 Temp
-36
+54
 Variant
--4
+-2
 P#
 Horse
 PP
@@ -44,170 +44,142 @@ Pace 1
 Pace 2
 Pace 3
 Pace 4
-2
-Rubys Creme Brulee
-2
-1-1¼
-1-1¼
+7
+Winslow
+7
+1-1°
 1-1½
-1-1¾
 1-1½
-1:59.3
-30.3
-*0.90
+1-1½
+1-2¼
+1:52.0
+28.3
+*0.50
+L
 Merriman, Aaron
-Hochstetler, John
-$25,500
-68
-74
-67
-62
-68
-4
-Sweetness N Light
-4
-2-1¼
-2-1¼
+Kahrig, Dana
+96
+109
+92
+92
+92
+3
+Southwind Caspian
+3
+2-1
 2-1½
-2-1¾
 2-1½
-1:59.4
-30.3
-8.70
-L
-Angus, Tyler
-Miller, Jacob
-$25,500
-66
-69
-67
-61
-68
-6
-Special Credit
-6
-3-3
-4-3¾
-3-4½
-3-5¼
-3-3¾
-2:00.2
-30.2
-11.90
-Thompson, Jason
-Driver, Timothy
-$25,500
-65
-62
-65
-60
-72
-1
-Punchin Preacher
-1
-xip7-12
-7-14¼
-6-7¾°°
-4-6¾
-4-4¼
-2:00.2
-29.4
-1.60
-L
+2-1½
+2-2¼
+1:52.2
+28.4
+29.20
 †
-Noble, Daniel
-Betts, Scott
-$22,500
-63
-26
-58
+Burke, Brad
+Burke, Ronald
+93
+104
+89
+91
 88
-82
-9
-Dj's Lukas
-[9
+5
+Looks Like Moni
+5
+3-2½
+3-3
+3-2½
+3-2½
+3-2¼
+1:52.2
+28.3
+17.70
+L
+†
+Jenson, Brady
+Betts, Scott
+93
+98
+89
+93
+92
+1
+Big Shoes
+1
 4-4½
-5-5¾
-4-6½
-5-8¼
-5-9¼
-2:01.2
-31.1
-61.80
+4-4
+4-4°
+4-3½
+4-3½
+1:52.3
+28.2
+2.60
+†
+Wrenn, Ronnie Jr
+Burke, Ronald
+92
+90
+93
+91
+93
+2
+Emerald's Legacy
+2
+5-6
+5-5½
+5-5
+5-5
+5-3¾
+1:52.4
+28.2
+6.00
 L
-†
-Miller, Emanuel
-Chupp, Marion
-$22,500
-59
-57
-63
-60
-58
-5
-Eighty Plus Eighty
-5
-6-6
-6-8¼
-7-8¾
-6-10¾
-6-11
-2:01.4
-31.0
-49.40
-Ebersole, Logan
-Miller, David
-$18,750
-57
-50
-58
-60
-59
-7
-Shesaflashphoto
-7
-5-4½°
-3-1¼°
-5-7°
-7-18¾
-7-25
-2:04.3
-34.1
-35.10
-L
-Ciocca, John Jr
-Hershberger, Levi
-$18,000
-44
-57
-82
-40
-3
-Ivy's Legacy
-3
-x8-22
-x8-ds
-8-ds
-8-ds
-8-ds
-13.40
-†
-Sugg, Kurt
-Sugg, Kurt
-$25,500
-8
-Dublins Delilah
-x8x
-x9-32
-x9-ds
-9-ds
-9-ds
-9-ds
-33.30
-†
 Irvine, Justin
-Yoder, Joseph
-$25,500
+Betts, Scott
+92
+84
+93
+93
+96
+6
+Jogging Full Trot
+6
+7-9½
+7-8½
+7-9
+6-6½
+6-4¾
+1:53.0
+27.4
+49.90
+L
+†
+Walters, Justin
+Wollam, Miles
+91
+71
+96
+90
+109
+4
+Sainthood
+4
+6-7½
+6-7
+6-7½°
+7-9½
+7-11
+1:54.1
+29.1
+40.50
+L
+†
+Johnston, Shawn
+Kahrig, Dana
+84
+78
+93
+89
+77
 1st Call
 2nd Call
 3rd Call
@@ -217,17 +189,17 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-29.2
-59.2
-1:29.0
-1:59.3
+27.1
+55.4
+1:23.2
+1:52.0
 Splits
-29.2
-30.0
-29.3
-30.3
+27.1
+28.3
+27.3
+28.3
 Winner
-#2 Rubys Creme Brulee (3, M, Volstead - Wendy's Girl - Lucky Chucky)
+#7 Winslow (5, G, Swan For All - Allie Labrook - Here Comes Herbie)
 Scratches
 None
 P#
@@ -235,28 +207,31 @@ Horse
 Win
 Place
 Show
-2
-Rubys Creme Brulee
-3.80
-2.60
+7
+Winslow
+3.00
+2.20
 2.10
-4
-Sweetness N Light
-8.80
+3
+Southwind Caspian
+11.80
 5.20
-6
-Special Credit
-3.80
-WPS Pool $9,351
+5
+Looks Like Moni
+3.00
+WPS Pool $10,600
 Wager
 Payoff
 Pool
 Exacta
-(2/4 $10.60)
-$13,673
+(7/3 $34.60)
+$11,107
 Trifecta
-(2/4/6 $56.80)
-$14,964
+(7/3/5 $173.20)
+$10,887
 20 Cent Superfecta
-(2/4/6/1 $48.48)
-$13,015
+(7/3/5/1 $41.94)
+$10,371
+Rolling Double-Daily Double
+(4/7 $117.60)
+$1,030
