@@ -1,27 +1,27 @@
-EMERALD'S LEGACY 2026-12-03 race 3
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261203&race=3&cardid=5&key=e28561f737dcae9bfbd3254d5115555c&source=stable
+ELLA JO 2026-12-05 race 12
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=NFLD&date=20261205&race=12&cardid=6&key=6daa176ec327edf31fc3c16e44b4a1de&source=stable
 
-Race #3 at The Meadows on December 3rd, 2026
-The Meadows - December 3rd, 2026 - Race #3 - Early Betting
-No video replay for this race available
+Race #12 at Northfield Park on December 5th, 2026
+Northfield Park - December 5th, 2026 - Race #12 - Late Betting
+Purchase the video replay of this race (TrackMaster Race Replays account required)
 Distance
 1 mile
 Gait
-Trot
+Pace
 Purse
-$20,000
+$11,500
 Class
-OPEN HCP
+FMNW5000L4
 CR
-92
+83
 Off Time
-6:05 PM
+10:44 PM
 Condition
-Fast
+Sloppy
 Temp
-54
+50
 Variant
--2
+-1
 P#
 Horse
 PP
@@ -45,141 +45,175 @@ Pace 2
 Pace 3
 Pace 4
 7
-Winslow
+Pams For Real
 7
-1-1°
-1-1½
-1-1½
-1-1½
-1-2¼
-1:52.0
-28.3
-*0.50
+9-14¾
+9-7¾
+9-6¼°°
+7-3½
+1-½
+1:56.3
+29.0
+72.70
+L
+Sugg, Kurt
+Miller, Edward
+72
+33
+92
+71
+92
+2
+Crytel Shadow
+2
+4-6
+2-1¾°
+1-¼°
+1-¼
+2-½
+1:56.3
+30.1
+11.60
+L
+Wilson, Jermarrio
+Wilson, Jermarrio
+69
+67
+79
+70
+63
+5
+Tiffany Blue
+5
+ip7-10¾
+7-4½°
+5-3°
+5-2
+3-¾
+1:56.4
+29.4
+11.60
+Noble, Daniel
+Oliverio, John
+69
+48
+87
+69
+74
+1
+Romeo's Juliet
+1
+2-2½
+3-1¾
+4-2
+4-1¾
+4-1¼
+1:56.4
+30.0
+*0.60
+L
+Tharps, Devon
+Troyer, Roeleta
+69
+80
+65
+62
+68
+4
+Major Megan
+4
+1-2½
+1-1¾
+2-¼
+2-¼
+5-1½
+1:56.4
+30.2
+5.10
 L
 Merriman, Aaron
-Kahrig, Dana
-96
-109
-92
-92
-92
-3
-Southwind Caspian
-3
-2-1
-2-1½
-2-1½
-2-1½
-2-2¼
-1:52.2
-28.4
-29.20
-†
-Burke, Brad
-Burke, Ronald
-93
-104
-89
-91
-88
-5
-Looks Like Moni
-5
-3-2½
-3-3
-3-2½
-3-2½
-3-2¼
-1:52.2
-28.3
-17.70
-L
-†
-Jenson, Brady
-Betts, Scott
-93
-98
-89
-93
-92
-1
-Big Shoes
-1
-4-4½
-4-4
-4-4°
-4-3½
-4-3½
-1:52.3
-28.2
-2.60
-†
-Wrenn, Ronnie Jr
-Burke, Ronald
-92
+Kreiser, Cory
+$18,000
+68
 90
-93
-91
-93
-2
-Emerald's Legacy
-2
-5-6
-5-5½
-5-5
-5-5
-5-3¾
-1:52.4
-28.2
-6.00
-L
+62
+62
+60
+6
+Elsa D
+6
+8-12¾
+8-5¾
+7-4¾°
+8-3½
+6-2
+1:57.0
+29.3
+6.20
 Irvine, Justin
-Betts, Scott
-92
-84
-93
-93
-96
-6
-Jogging Full Trot
-6
-7-9½
-7-8½
-7-9
-6-6½
-6-4¾
-1:53.0
-27.4
-49.90
-L
-†
-Walters, Justin
-Wollam, Miles
+Presto, Brandon
+$21,750
+69
+40
 91
-71
-96
-90
-109
-4
-Sainthood
-4
-6-7½
-6-7
-6-7½°
-7-9½
-7-11
-1:54.1
-29.1
-40.50
-L
-†
-Johnston, Shawn
-Kahrig, Dana
-84
-78
-93
-89
+68
 77
+9
+Rockabillycockshut
+[9
+3-4½
+4-3
+6-3½
+6-2¾
+7-2½
+1:57.0
+30.0
+32.00
+Rhoades, Braiden
+Roegner, Jessica
+69
+74
+69
+62
+70
+3
+Mollys Ace N
+3
+5-7¾
+5-3°
+3-1½°
+3-1¾
+8-3
+1:57.1
+30.2
+35.40
+L
+Ciocca, John Jr
+Deyermand, Cory
+67
+60
+81
+69
+59
+8
+Ella Jo
+8
+6-9¾°
+6-4¼
+8-4¾
+9-4¾
+9-4¾
+1:57.3
+30.1
+11.30
+L
+Widger, Samuel
+Betts, Scott
+68
+53
+87
+63
+67
 1st Call
 2nd Call
 3rd Call
@@ -189,17 +223,17 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-27.1
-55.4
-1:23.2
-1:52.0
+27.4
+57.2
+1:26.2
+1:56.3
 Splits
-27.1
-28.3
-27.3
-28.3
+27.4
+29.3
+29.0
+30.1
 Winner
-#7 Winslow (5, G, Swan For All - Allie Labrook - Here Comes Herbie)
+#7 Pams For Real (4, M, Rusty's For Real - Southwind Wichita - Bettor's Delight)
 Scratches
 None
 P#
@@ -208,30 +242,27 @@ Win
 Place
 Show
 7
-Winslow
-3.00
-2.20
-2.10
-3
-Southwind Caspian
-11.80
-5.20
+Pams For Real
+147.40
+75.60
+12.60
+2
+Crytel Shadow
+15.80
+7.20
 5
-Looks Like Moni
-3.00
-WPS Pool $10,600
+Tiffany Blue
+4.00
+WPS Pool $14,502
 Wager
 Payoff
 Pool
 Exacta
-(7/3 $34.60)
-$11,107
+(7/2 $664.70)
+$14,410
 Trifecta
-(7/3/5 $173.20)
-$10,887
+(7/2/5 $6,309.70)
+$16,323
 20 Cent Superfecta
-(7/3/5/1 $41.94)
-$10,371
-Rolling Double-Daily Double
-(4/7 $117.60)
-$1,030
+(7/2/ALL/ALL $61.84)
+$10,984
