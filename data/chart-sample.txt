@@ -1,25 +1,25 @@
-ELLA JO 2026-12-05 race 12
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=NFLD&date=20261205&race=12&cardid=6&key=6daa176ec327edf31fc3c16e44b4a1de&source=stable
+PUNCHIN PREACHER 2026-12-09 race 3
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261209&race=3&cardid=5&key=56dbd7d5655623df1be58eff7880d07b&source=stable
 
-Race #12 at Northfield Park on December 5th, 2026
-Northfield Park - December 5th, 2026 - Race #12 - Late Betting
-Purchase the video replay of this race (TrackMaster Race Replays account required)
+Race #3 at The Meadows on December 9th, 2026
+The Meadows - December 9th, 2026 - Race #3 - Early Betting
+No video replay for this race available
 Distance
 1 mile
 Gait
-Pace
+Trot
 Purse
-$11,500
+$7,100
 Class
-FMNW5000L4
+CDCLMNW2
 CR
-83
+71
 Off Time
-10:44 PM
+1:32 PM
 Condition
-Sloppy
+Fast
 Temp
-50
+46
 Variant
 -1
 P#
@@ -44,176 +44,188 @@ Pace 1
 Pace 2
 Pace 3
 Pace 4
-7
-Pams For Real
-7
-9-14¾
-9-7¾
-9-6¼°°
-7-3½
-1-½
-1:56.3
-29.0
-72.70
-L
-Sugg, Kurt
-Miller, Edward
-72
-33
-92
-71
-92
-2
-Crytel Shadow
-2
-4-6
-2-1¾°
-1-¼°
-1-¼
-2-½
-1:56.3
-30.1
-11.60
-L
-Wilson, Jermarrio
-Wilson, Jermarrio
-69
-67
-79
-70
-63
-5
-Tiffany Blue
-5
-ip7-10¾
-7-4½°
-5-3°
-5-2
-3-¾
-1:56.4
-29.4
-11.60
-Noble, Daniel
-Oliverio, John
-69
-48
-87
-69
-74
 1
-Romeo's Juliet
+Punchin Preacher
 1
-2-2½
-3-1¾
-4-2
-4-1¾
-4-1¼
-1:56.4
-30.0
-*0.60
-L
-Tharps, Devon
-Troyer, Roeleta
-69
-80
-65
-62
-68
-4
-Major Megan
-4
-1-2½
+3-3½
+3-3
+2-1°
+3-2½
 1-1¾
-2-¼
-2-¼
-5-1½
-1:56.4
-30.2
-5.10
-L
-Merriman, Aaron
-Kreiser, Cory
-$18,000
-68
-90
-62
-62
-60
-6
-Elsa D
-6
-8-12¾
-8-5¾
-7-4¾°
-8-3½
-6-2
-1:57.0
+1:56.0
 29.3
-6.20
-Irvine, Justin
-Presto, Brandon
-$21,750
-69
-40
-91
-68
-77
-9
-Rockabillycockshut
-[9
-3-4½
-4-3
-6-3½
-6-2¾
-7-2½
-1:57.0
-30.0
-32.00
-Rhoades, Braiden
-Roegner, Jessica
-69
-74
-69
-62
-70
-3
-Mollys Ace N
-3
-5-7¾
-5-3°
-3-1½°
-3-1¾
-8-3
-1:57.1
-30.2
-35.40
+6.10
 L
-Ciocca, John Jr
-Deyermand, Cory
-67
-60
-81
-69
-59
-8
-Ella Jo
-8
-6-9¾°
-6-4¼
-8-4¾
-9-4¾
-9-4¾
-1:57.3
-30.1
-11.30
-L
-Widger, Samuel
+†
+Bateson, Case
 Betts, Scott
+$20,250
+77
+96
+82
+56
+72
+8
+Ponda Aid
+8
+5-6½
+5-6
+4-2½°
+2-1½
+2-1¾
+1:56.2
+29.3
+*0.90
+L
+†
+Merriman, Aaron
+Stillings, Tyler
+$22,950
+77
+86
+85
+64
+73
+2
+Tricky Kris
+2
+2-1½
+2-1½
+3-2
+4-3½
+3-4
+1:56.4
+30.1
+5.00
+L
+Irvine, Justin
+Pirillo, Justin
+$20,250
+73
+104
+81
+47
+60
+3
+Rt Misty
+3
+6-8
+6-7½
+6-4½°
+5-6½
+4-8
+1:57.3
+30.2
+20.70
+L
+Wrenn, Ronnie Jr
+Mullett, Justin
+$16,200
+69
+78
+83
+61
+54
+9
+Rt Gratitude
+9
+9-12½
+9-12
+9-7½
+6-7¼
+5-9¼
+1:57.4
+30.1
+91.00
+Walters, Justin
+Shaw, Jason
+$19,575
+69
+61
+84
 68
-53
-87
 63
+4
+Sweet Judy T
+4
+1-1½
+1-1½
+1-1
+1-1½
+6-9½
+1:57.4
+31.3
+3.50
+L
+†
+Yoder, Wilbur
+Yoder, Wilbur
+$19,575
 67
+109
+80
+48
+30
+6
+Come N Get Me
+6
+8-11
+8-10½
+8-6½°
+7-7¾
+7-10
+1:58.0
+30.2
+11.50
+L
+†
+Barnard, Jesse
+Barnard, Jesse
+$20,250
+67
+66
+83
+65
+55
+5
+Next Of Kin
+5
+7-9½
+7-9
+7-5½
+8-8¾
+8-11¼
+1:58.1
+31.0
+96.70
+†
+Zendt, Brian
+Mullett, Justin
+$20,250
+65
+72
+82
+62
+45
+7
+Winnie Werewolf
+7
+4-5
+4-4½
+5-3½
+9-9¾
+9-12½
+1:58.2
+31.3
+109.40
+Shaw, Christopher
+Brown, Ashley
+$16,200
+65
+91
+83
+53
+33
 1st Call
 2nd Call
 3rd Call
@@ -223,17 +235,17 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-27.4
-57.2
-1:26.2
-1:56.3
+27.1
+56.2
+1:26.1
+1:56.0
 Splits
-27.4
-29.3
-29.0
-30.1
+27.1
+29.1
+29.4
+29.4
 Winner
-#7 Pams For Real (4, M, Rusty's For Real - Southwind Wichita - Bettor's Delight)
+#1 Punchin Preacher (3, G, Father Patrick - Cultured Pearl - Like A Prayer)
 Scratches
 None
 P#
@@ -241,28 +253,31 @@ Horse
 Win
 Place
 Show
-7
-Pams For Real
-147.40
-75.60
-12.60
+1
+Punchin Preacher
+14.20
+6.40
+4.40
+8
+Ponda Aid
+3.60
+3.40
 2
-Crytel Shadow
-15.80
-7.20
-5
-Tiffany Blue
+Tricky Kris
 4.00
-WPS Pool $14,502
+WPS Pool $7,572
 Wager
 Payoff
 Pool
 Exacta
-(7/2 $664.70)
-$14,410
+(1/8 $47.20)
+$11,337
 Trifecta
-(7/2/5 $6,309.70)
-$16,323
+(1/8/2 $184.40)
+$8,783
 20 Cent Superfecta
-(7/2/ALL/ALL $61.84)
-$10,984
+(1/8/2/3 $100.58)
+$9,851
+Rolling Double-Daily Double
+(1/1 $104.60)
+$1,302
