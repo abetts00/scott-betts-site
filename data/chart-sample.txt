@@ -1,27 +1,27 @@
-PUNCHIN PREACHER 2026-12-09 race 3
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261209&race=3&cardid=5&key=56dbd7d5655623df1be58eff7880d07b&source=stable
+LOOKS LIKE MONI 2026-12-10 race 5
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261210&race=5&cardid=5&key=743f9337bb8ae5e58232826d0d0f48ba&source=stable
 
-Race #3 at The Meadows on December 9th, 2026
-The Meadows - December 9th, 2026 - Race #3 - Early Betting
+Race #5 at The Meadows on December 10th, 2026
+The Meadows - December 10th, 2026 - Race #5 - Early Betting
 No video replay for this race available
 Distance
 1 mile
 Gait
 Trot
 Purse
-$7,100
+$13,100
 Class
-CDCLMNW2
+NW11001L4
 CR
-71
+90
 Off Time
-1:32 PM
+2:31 PM
 Condition
 Fast
 Temp
-46
+47
 Variant
--1
+-2
 P#
 Horse
 PP
@@ -44,188 +44,159 @@ Pace 1
 Pace 2
 Pace 3
 Pace 4
-1
-Punchin Preacher
-1
-3-3½
-3-3
-2-1°
-3-2½
-1-1¾
-1:56.0
-29.3
-6.10
-L
-†
-Bateson, Case
-Betts, Scott
-$20,250
-77
-96
-82
-56
-72
-8
-Ponda Aid
-8
-5-6½
-5-6
-4-2½°
-2-1½
-2-1¾
-1:56.2
-29.3
-*0.90
-L
-†
-Merriman, Aaron
-Stillings, Tyler
-$22,950
-77
-86
-85
-64
-73
-2
-Tricky Kris
-2
-2-1½
-2-1½
-3-2
-4-3½
-3-4
-1:56.4
-30.1
-5.00
-L
-Irvine, Justin
-Pirillo, Justin
-$20,250
-73
-104
-81
-47
-60
-3
-Rt Misty
-3
-6-8
-6-7½
-6-4½°
-5-6½
-4-8
-1:57.3
-30.2
-20.70
-L
-Wrenn, Ronnie Jr
-Mullett, Justin
-$16,200
-69
-78
-83
-61
-54
-9
-Rt Gratitude
-9
-9-12½
-9-12
-9-7½
-6-7¼
-5-9¼
-1:57.4
-30.1
-91.00
-Walters, Justin
-Shaw, Jason
-$19,575
-69
-61
-84
-68
-63
 4
-Sweet Judy T
+Good Feeln To Know
 4
+1-1°
 1-1½
 1-1½
 1-1
-1-1½
-6-9½
-1:57.4
-31.3
-3.50
+1-½
+1:53.2
+28.2
+1.70
 L
-†
-Yoder, Wilbur
-Yoder, Wilbur
-$19,575
-67
-109
-80
-48
-30
-6
-Come N Get Me
-6
-8-11
-8-10½
-8-6½°
-7-7¾
-7-10
-1:58.0
-30.2
-11.50
-L
-†
-Barnard, Jesse
-Barnard, Jesse
-$20,250
-67
-66
+Walters, Justin
+Hercules, James Jr
+88
+100
 83
-65
-55
+75
+94
+3
+Sforza
+3
+2-1
+2-1½
+2-1½
+3-2
+2-½
+1:53.2
+28.1
+*1.00
+L
+Merriman, Aaron
+Bercury, William
+88
+96
+81
+75
+99
 5
-Next Of Kin
+Mooter Tooter
 5
-7-9½
+7-8
 7-9
 7-5½
-8-8¾
-8-11¼
-1:58.1
-31.0
-96.70
+5-4½
+3-¾
+1:53.3
+27.2
+6.20
 †
+Irvine, Justin
+Burke, Ronald
+87
+68
+79
+88
+113
+1
+Channing
+1
+4-3½
+4-4½
+3-2½°
+2-1
+4-1½
+1:53.3
+28.1
+12.40
+†
+Wrenn, Ronnie Jr
+Burke, Ronald
+86
+86
+79
+83
+98
+6
+Jogging Full Trot
+6
+8-9½
+8-10½
+8-7
+8-6½
+5-4
+1:54.1
+27.4
+39.20
+L
+†
+Brown, Brady
+Wollam, Miles
+85
+63
+79
+90
+107
+7
+Looks Like Moni
+7
+3-2½°
+3-3
+4-3
+4-3½
+6-4¾
+1:54.2
+28.4
+15.30
+L
+†
+Jenson, Brady
+Betts, Scott
+84
+91
+82
+75
+88
+2
+Southwind Chicago
+2
+6-6½
+6-7½
+6-5
+6-5
+7-5¾
+1:54.3
+28.3
+43.60
 Zendt, Brian
 Mullett, Justin
-$20,250
-65
-72
 82
-62
-45
-7
-Winnie Werewolf
-7
-4-5
-4-4½
-5-3½
-9-9¾
-9-12½
-1:58.2
-31.3
-109.40
-Shaw, Christopher
-Brown, Ashley
-$16,200
-65
-91
-83
-53
-33
+74
+79
+85
+92
+8
+Onajetplane
+8
+5-5
+5-6
+5-4°
+7-5½
+8-7¾
+1:55.0
+29.1
+25.70
+L
+Palone, David
+Palone, Michael
+82
+82
+81
+85
+82
 1st Call
 2nd Call
 3rd Call
@@ -235,17 +206,17 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-27.1
-56.2
-1:26.1
-1:56.0
+27.3
+56.3
+1:25.0
+1:53.2
 Splits
-27.1
-29.1
-29.4
-29.4
+27.3
+29.0
+28.2
+28.2
 Winner
-#1 Punchin Preacher (3, G, Father Patrick - Cultured Pearl - Like A Prayer)
+#4 Good Feeln To Know (7, G, Trixton - Gentle True Spirit - Cantab Hall)
 Scratches
 None
 P#
@@ -253,31 +224,31 @@ Horse
 Win
 Place
 Show
-1
-Punchin Preacher
-14.20
-6.40
-4.40
-8
-Ponda Aid
-3.60
-3.40
-2
-Tricky Kris
-4.00
-WPS Pool $7,572
+4
+Good Feeln To Know
+5.40
+2.40
+2.10
+3
+Sforza
+2.20
+2.10
+5
+Mooter Tooter
+3.80
+WPS Pool $19,236
 Wager
 Payoff
 Pool
 Exacta
-(1/8 $47.20)
-$11,337
+(4/3 $9.40)
+$24,121
 Trifecta
-(1/8/2 $184.40)
-$8,783
+(4/3/5 $60.00)
+$14,951
 20 Cent Superfecta
-(1/8/2/3 $100.58)
-$9,851
+(4/3/5/1 $16.56)
+$12,774
 Rolling Double-Daily Double
-(1/1 $104.60)
-$1,302
+(2/4 $704.40)
+$1,320
