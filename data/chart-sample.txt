@@ -1,27 +1,27 @@
-LOOKS LIKE MONI 2026-12-10 race 5
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261210&race=5&cardid=5&key=743f9337bb8ae5e58232826d0d0f48ba&source=stable
+ELLA JO 2026-12-12 race 10
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=NFLD&date=20261212&race=10&cardid=6&key=7da3619462e46479c3130eae89aa6414&source=stable
 
-Race #5 at The Meadows on December 10th, 2026
-The Meadows - December 10th, 2026 - Race #5 - Early Betting
+Race #10 at Northfield Park on December 12th, 2026
+Northfield Park - December 12th, 2026 - Race #10 - Late Betting
 No video replay for this race available
 Distance
 1 mile
 Gait
-Trot
+Pace
 Purse
-$13,100
+$11,500
 Class
-NW11001L4
+FMNW5000L4
 CR
-90
+83
 Off Time
-2:31 PM
+9:30 PM
 Condition
 Fast
 Temp
-47
+44
 Variant
--2
+-1
 P#
 Horse
 PP
@@ -44,159 +44,174 @@ Pace 1
 Pace 2
 Pace 3
 Pace 4
-4
-Good Feeln To Know
-4
-1-1°
-1-1½
-1-1½
-1-1
-1-½
-1:53.2
-28.2
-1.70
-L
-Walters, Justin
-Hercules, James Jr
-88
-100
-83
-75
-94
-3
-Sforza
-3
-2-1
-2-1½
-2-1½
-3-2
+9
+Ribbon Ridge
+[9
+4-4¼
+2-1°
+2-¾°
 2-½
-1:53.2
-28.1
-*1.00
+1-1¼
+1:54.4
+29.4
+5.30
+Ciocca, John Jr
+Millner, Jessica
+81
+87
+85
+78
+74
+2
+Survivin Fire
+2
+1-1°
+1-1
+1-¾
+1-½
+2-1¼
+1:55.0
+30.1
+*1.10
+L
+Noble, Daniel
+Davis, Lorie
+78
+103
+70
+75
+65
+1
+Jk My Girl
+1
+3-2½
+4-2¾°
+4-2½°
+4-2¾
+3-1½
+1:55.0
+29.4
+5.00
+L
+Smithpeters, Sean
+Smithpeters, Sean
+78
+93
+69
+76
+74
+4
+Ella Jo
+4
+6-8¾
+6-5°
+6-4¼°
+6-4¾
+4-2¾
+1:55.2
+29.3
+2.90
+L
+Widger, Samuel
+Betts, Scott
+77
+68
+85
+78
+75
+5
+Major Megan
+5
+2-1
+3-1¼
+3-1½
+3-2½
+5-2¾
+1:55.2
+30.1
+11.90
 L
 Merriman, Aaron
-Bercury, William
-88
-96
-81
-75
+Kreiser, Cory
+77
 99
-5
-Mooter Tooter
-5
-7-8
-7-9
-7-5½
-5-4½
-3-¾
-1:53.3
-27.2
-6.20
-†
-Irvine, Justin
-Burke, Ronald
-87
-68
-79
-88
-113
-1
-Channing
-1
-4-3½
-4-4½
-3-2½°
-2-1
-4-1½
-1:53.3
-28.1
-12.40
-†
-Wrenn, Ronnie Jr
-Burke, Ronald
-86
-86
-79
-83
-98
-6
-Jogging Full Trot
-6
-8-9½
-8-10½
-8-7
-8-6½
-5-4
-1:54.1
-27.4
-39.20
-L
-†
-Brown, Brady
-Wollam, Miles
-85
-63
-79
-90
-107
-7
-Looks Like Moni
-7
-3-2½°
-3-3
-4-3
-4-3½
-6-4¾
-1:54.2
-28.4
-15.30
-L
-†
-Jenson, Brady
-Betts, Scott
-84
-91
-82
-75
-88
-2
-Southwind Chicago
-2
-6-6½
-6-7½
-6-5
-6-5
-7-5¾
-1:54.3
-28.3
-43.60
-Zendt, Brian
-Mullett, Justin
-82
+69
 74
-79
-85
-92
+65
+6
+Rockabillycockshut
+6
+7-10½
+7-7¼
+7-5¼
+7-5¾
+6-2¾
+1:55.2
+29.2
+32.30
+Rhoades, Braiden
+Roegner, Jessica
+78
+62
+84
+84
+80
 8
-Onajetplane
+Tiffany Blue
 8
-5-5
-5-6
-5-4°
-7-5½
-8-7¾
-1:55.0
+9-14¼
+9-10¾
+9-7¼
+8-6½
+7-3¼
+1:55.2
 29.1
-25.70
+36.90
+Irvine, Justin
+Oliverio, John
+$21,750
+79
+48
+87
+92
+88
+3
+Mollys Ace N
+3
+5-6¾
+5-3¾
+5-3¼
+5-4¾
+8-4
+1:55.3
+30.1
+30.90
 L
-Palone, David
-Palone, Michael
-82
-82
-81
-85
-82
+Sugg, Kurt
+Deyermand, Cory
+76
+77
+83
+78
+67
+7
+Shesalljackedup
+7
+8-12¾
+8-8¾
+8-6°
+9-6¾
+9-4½
+1:55.3
+29.3
+65.20
+Ebersole, Logan
+Justice, Roy
+77
+54
+89
+89
+78
 1st Call
 2nd Call
 3rd Call
@@ -206,17 +221,17 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-27.3
-56.3
-1:25.0
-1:53.2
+27.1
+56.2
+1:24.4
+1:54.4
 Splits
-27.3
-29.0
+27.1
+29.1
 28.2
-28.2
+30.0
 Winner
-#4 Good Feeln To Know (7, G, Trixton - Gentle True Spirit - Cantab Hall)
+#9 Ribbon Ridge (7, M, Artspeak - Winbak Speedi - Riverboat King)
 Scratches
 None
 P#
@@ -224,31 +239,31 @@ Horse
 Win
 Place
 Show
-4
-Good Feeln To Know
-5.40
-2.40
-2.10
-3
-Sforza
+9
+Ribbon Ridge
+12.60
+5.00
+3.40
+2
+Survivin Fire
+2.60
 2.20
-2.10
-5
-Mooter Tooter
-3.80
-WPS Pool $19,236
+1
+Jk My Girl
+3.20
+WPS Pool $13,590
 Wager
 Payoff
 Pool
 Exacta
-(4/3 $9.40)
-$24,121
+(9/2 $22.80)
+$13,840
 Trifecta
-(4/3/5 $60.00)
-$14,951
-20 Cent Superfecta
-(4/3/5/1 $16.56)
-$12,774
-Rolling Double-Daily Double
-(2/4 $704.40)
-$1,320
+(9/2/1 $70.10)
+$14,423
+Pick Five-Pick 5
+(6/7/1/1,3/9 $387.70)
+$7,979
+20 Cent Super - High Five-Pentafecta
+(9/2/1/4/5 $147.90)
+$10,304
