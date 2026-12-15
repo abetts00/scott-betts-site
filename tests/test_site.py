@@ -1,0 +1,34 @@
+import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+import json
+import re
+from data import build
+
+
+class StableTests(unittest.TestCase):
+    def test_fastest_win(self):
+        rows = [{"finish": finish, "time": time} for finish, time in [
+            ("3rd", "1:55.0"), ("1st", "1:58.4"), ("Scratched", "1:49.2"),
+            ("1st", "0:27.1 - 1:56.0")]]
+        record = build.horse_stats({"starts": rows})
+        self.assertEqual((record["best"],record["starts"],record["w"]), ("1:56.0",3,2))
+        self.assertIsNone(build.horse_stats({"starts":rows[:1]})["best"])
+
+    def test_links_and_duplicate_guard(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            data = root / "races.json"
+            data.write_bytes(Path("data/data.json").read_bytes())
+            with patch("sys.argv", ["build", str(data), "data/config.json", tmp]):
+                build.main()
+                for page in root.glob("*.html"):
+                    for href in re.findall(r'href="(horse-[^"]+.html)"', page.read_text()):
+                        self.assertTrue((root/href).exists(), href)
+                feed = json.loads(data.read_text())
+                rows = next(h["starts"] for h in feed["horses"] if h.get("starts"))
+                rows.append(rows[0])
+                data.write_text(json.dumps(feed))
+                with self.assertRaises(ValueError):
+                    build.main()

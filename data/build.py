@@ -53,6 +53,8 @@ def horse_stats(h):
     sh = sum(1 for s in starts if place(s.get("finish")) == 3)
     best = None
     for s in starts:
+        if place(s.get("finish")) != 1:
+            continue
         ft = final_time(s.get("time"))
         if secs(ft) is not None and (best is None or secs(ft) < secs(best)):
             best = ft
@@ -100,15 +102,19 @@ def page(cfg, title, body, active, desc="", extra_head=""):
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
-<meta name="description" content="{esc(desc or cfg['tagline'])}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc or title)}">
+<meta property="og:type" content="website">
+<script defer src="stable.js"></script>
+<meta name="description" content="{esc(desc or title)}">
 <meta name="theme-color" content="#08090b">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">{extra_head}
 </head><body>
 <header class="site"><div class="wrap">{brand_html(cfg)}<nav>{links}</nav>{soc}</div></header>
-{body}
-<footer><div class="wrap">{brand_html(cfg)}<div>&copy; {date.today().year} {esc(cfg['name'])}. Race data courtesy of TrackMaster. Updated {esc(cfg.get('updated',''))}.</div>{soc}</div></footer>
+<main>{body}</main>
+<footer><div class="wrap">{brand_html(cfg)}<div>&copy; {date.today().year} {esc(cfg['name'])}. Race data courtesy of TrackMaster. Site built {esc(cfg.get('updated',''))}.</div>{soc}</div></footer>
 </body></html>"""
 
 def results_table(rows, limit=None):
@@ -116,7 +122,7 @@ def results_table(rows, limit=None):
         rows = rows[:limit]
     if not rows:
         return '<p class="note">No race results to show yet.</p>'
-    out = ['<div class="scroll"><table><thead><tr><th>Date</th><th>Horse</th><th>Track</th><th>Race</th><th>Finish</th><th>Time</th><th>Driver</th><th></th></tr></thead><tbody>']
+    out = ['<div class="scroll"><table><thead><tr><th>Date</th><th>Horse</th><th>Track</th><th>Race</th><th>Finish</th><th>Race time</th><th>Driver</th><th></th></tr></thead><tbody>']
     for r in rows:
         p = place(r.get("finish"))
         cls = "win" if p == 1 else ""
@@ -128,7 +134,7 @@ def results_table(rows, limit=None):
         )
         t = "" if is_scratch(r.get("finish")) else (final_time(r.get("time")) or "")
         out.append(
-            f'<tr class="{cls}"><td>{fmt_date(r["date"])}</td><td><b>{esc(r["horse"].title())}</b></td>'
+            f'<tr class="{cls}"><td>{fmt_date(r["date"])}</td><td><b>{horse_link(r["horse"])}</b></td>'
             f'<td>{esc(r.get("track"))}</td><td>{esc(r.get("race"))}</td>'
             f'<td><span class="pill {pill}">{esc(r.get("finish"))}</span></td>'
             f'<td>{esc(t)}</td><td>{esc(r.get("driver") or "")}</td><td>{chart}</td></tr>'
@@ -244,6 +250,14 @@ def kleron_csv(horses):
     w.writerows(rows)
     return buf.getvalue(), len(rows)
 
+def profile(name):
+    return "horse-" + re.sub("[^a-z0-9]+", "-", name.lower().replace("'", "")).strip("-") + ".html"
+
+
+def horse_link(name):
+    return f'<a href="{profile(name)}">{esc(string.capwords(name.lower()))}</a>'
+
+
 def main():
     data_p, cfg_p, out_p = map(Path, sys.argv[1:4])
     data = json.loads(data_p.read_text())
@@ -252,12 +266,27 @@ def main():
     out_p.mkdir(parents=True, exist_ok=True)
 
     horses = data.get("horses", [])
+    seen = set()
+    for h in horses:
+        for row in h.get("starts", []):
+            key = (h["name"].upper(), row["date"], row.get("track"), str(row.get("race")))
+            if key in seen or not parse_date(row["date"]):
+                raise ValueError(f"Check duplicate or invalid race: {key}")
+            seen.add(key)
+        h.get("starts", []).sort(key=lambda r: r["date"], reverse=True)
     k_text, k_n = kleron_csv(horses)
     (data_p.parent / "kleron-races.csv").write_text(k_text)
     former = {n.upper() for n in cfg.get("formerHorses", [])}
     window = int(cfg.get("currentWithinDays", 90))
     today = date.today()
     pending = [n for n in cfg.get("pendingHorses", [])]
+    own_cfg = cfg.get("ownership", {})
+    listed = {n: share_pct(cfg, n) for n in own_cfg.get("available", {}) if (share_pct(cfg,n) or 0) > 0}
+    for name in listed:
+        if name.upper() in former:
+            raise ValueError(f"Former horse listed for sale: {name}")
+        if name.upper() not in {n.upper() for n in pending}:
+            pending.append(name)
     pending_up = {n.upper() for n in pending}
     current = []
     for h in horses:
@@ -283,12 +312,10 @@ def main():
         for s in h.get("starts", []):
             all_rows.append({**s, "horse": h["name"]})
     all_rows.sort(key=lambda r: r["date"], reverse=True)
-    upcoming = sorted(data.get("upcoming", []), key=lambda u: u["date"])
+    upcoming = sorted((u for u in data.get("upcoming", []) if u["date"] >= today.isoformat()), key=lambda u: u["date"])
 
     wins = [r for r in all_rows if place(r.get("finish")) == 1]
     raced = [r for r in all_rows if not is_scratch(r.get("finish"))]
-    win_pct = round(100 * len(wins) / len(raced)) if raced else 0
-    n_horses = len(horses) + len(pending)
 
     contact = ""
     c = cfg.get("contact", {})
@@ -307,40 +334,49 @@ def main():
         )
 
     # ---------- home ----------
-    ss = cfg.get("seasonStats")
-    if ss:
-        tiles = [
-            (ss["starts"], f'Starts in {ss["year"]}'),
-            (f'{ss["wins"]}-{ss["seconds"]}-{ss["thirds"]}', "Wins - Places - Shows"),
-            (ss["earnings"], "Earnings"),
-            (ss["rating"], "Rating"),
-        ]
-    else:
-        tiles = [(len(wins), "Wins this season"), (len(raced), "Starts"), (f"{win_pct}%", "Win rate"), (n_horses, "Horses in the barn")]
+    roster = horses + [{"name": n, "starts": []} for n in pending]
+    if len({profile(h["name"]) for h in roster}) != len(roster):
+        raise ValueError("Duplicate horse profile path")
+    recent = raced[:30]
+    podium = [sum(place(r.get("finish")) == p for r in recent) for p in (1,2,3)]
+    tiles = [(len(recent), "Recent starts"), *zip(podium, ["Wins", "Seconds", "Thirds"])]
+    featured = "".join(
+        f'<article class="offer"><div><div class="eyebrow">Shares available · {pct_txt(v)} open</div>'
+        f'<h2>{horse_link(n)}</h2></div><a class="btn" href="owners.html#calc-{profile(n)[:-5]}">Estimate my costs →</a></article>'
+        for n,v in listed.items()
+    )
+    latest = ""
+    if wins:
+        w = wins[0]
+        if w["horse"].upper() in {n.upper() for n in listed}:
+            match = f'<h2>{horse_link(w["horse"])}</h2>'
+            featured = featured.replace(match, match + f'<a href="racing.html#replays">Latest win · {fmt_date(w["date"])} · {esc(w.get("track"))} · {esc(final_time(w.get("time")))} →</a>')
+        else:
+            latest = f"""<article class="offer latest"><div><div class="eyebrow">Latest win · {fmt_date(w['date'])}</div>
+        <h2>{horse_link(w['horse'])}</h2>{esc(w.get('track'))} · Race {esc(w.get('race'))} · {esc(final_time(w.get('time')))}</div>
+        <a class="btn alt" href="racing.html#replays">Winner’s circle →</a></article>"""
+    next_up = f'<h2>Next to race</h2>{upcoming_block(upcoming[:4])}' if upcoming else ""
     stats_html = '<div class="stats"><div class="wrap">' + "".join(f'<div class="stat"><b>{esc(a)}</b><span>{esc(b)}</span></div>' for a, b in tiles)
     home = f"""
-<div class="hero"><div class="wrap">
-<div class="badge">2018 Meadows Horse of the Year &middot; Phoenix Warrior N</div>
-<h1>Scott Betts<br><span class="grad">Racing</span></h1>
-<p class="tag">{esc(cfg['tagline'])}. Standardbreds trained at The Meadows and raced at Northfield Park and beyond.</p>
-<a class="btn" href="horses.html">Meet the Horses</a><a class="btn alt" href="racing.html#replays">Watch Replays</a>
-</div></div>
-{stats_html}
-</div></div>
-<section><div class="wrap cols">
-<div><div class="eyebrow">Live from the track</div><h2>Recent Results</h2><p class="sub">Updated automatically every morning from TrackMaster race charts.</p>
-{results_table(all_rows, 8)}
-<p><a href="racing.html#results">See all results &rarr;</a></p></div>
-<div><div class="eyebrow">Coming up</div><h2>Up Next</h2><p class="sub">Entries for the coming days.</p>{upcoming_block(upcoming)}<p><a href="racing.html#entries">All entries &rarr;</a></p></div>
-</div></section>
+<div class="cover">
+<div class="finish"><img src="memoriam/phoenix-winning.jpg" alt="Phoenix Warrior N winning on a snowy track" fetchpriority="high">
+<a href="memoriam.html">Phoenix Warrior N &nbsp; / &nbsp; Chris Gooden Photos</a></div>
+<div class="wrap"><div class="eyebrow">The Meadows &nbsp; / &nbsp; Pennsylvania</div>
+<h1>Scott Betts<br><em>Racing</em></h1>
+<p>Family-run Standardbred training at The Meadows.<br>Join the stable with a share starting at {esc(own_cfg.get("minShare",1))}%.</p>
+<a class="btn" href="owners.html#available">Become an owner</a><a class="btn alt" href="horses.html">Meet the horses</a></div></div>
+{stats_html}</div><div class="scope">Current roster · Last {len(recent)} recorded starts{(" through " + fmt_date(recent[0]["date"])) if recent else ""}</div></div>
+<section><div class="wrap">{next_up}{featured}{latest}</div></section>
 <section class="alt"><div class="wrap about">
 {photo_html(cfg)}
 <div class="story"><div class="eyebrow">The trainer</div><h2>Meet Scott</h2>
 {story_html(cfg).split("</p>")[0] + "</p>" if cfg.get("story") else ""}
 <a class="btn" href="about.html">Read Scott's story</a></div>
 </div></section>
+<section><div class="wrap"><div class="eyebrow">From the track</div><h2>Recent results</h2>
+{results_table(all_rows,5)}<p><a href="racing.html#results">All results →</a></p></div></section>
 {contact}"""
-    (out_p / "index.html").write_text(page(cfg, cfg["name"], home, "home"))
+    (out_p / "index.html").write_text(page(cfg, cfg["name"], home, "home", "Standardbred training at The Meadows in Pennsylvania. Explore fractional ownership, horses and race results with Scott Betts Racing."))
 
     # ---------- horses ----------
     cards = []
@@ -349,26 +385,45 @@ def main():
         last = next((x for x in h.get("starts", []) if not is_scratch(x.get("finish"))), None)
         last_html = ""
         if last:
-            lt = final_time(last.get("time"))
+            lt = final_time(last.get("time")) if place(last.get('finish')) == 1 else None
             last_html = (
                 f'<div class="last"><b>Last start:</b> {fmt_date(last["date"])} at {esc(last.get("track"))}, '
                 f'{esc(last.get("finish"))}' + (f' in {esc(lt)}' if lt else "") + "</div>"
             )
         cards.append(
-            f'<div class="card horse">{media_html(cfg, h["name"])}<h3>{esc(h["name"].title())}</h3>'
+            f'<div class="card horse">{media_html(cfg, h["name"])}<h3>{horse_link(h["name"])}</h3>'
             f'<div class="pedi">{esc((h.get("sire") or "").title())} &times; {esc((h.get("dam") or "").title())}</div>'
             f'<div class="rec"><div><b>{st["starts"]}</b><span>Starts</span></div><div><b>{st["w"]}</b><span>Wins</span></div>'
             f'<div><b>{st["p"]}</b><span>2nd</span></div><div><b>{st["s"]}</b><span>3rd</span></div>'
-            f'<div><b>{esc(st["best"] or "-")}</b><span>Best mile</span></div></div>{last_html}</div>'
+            f'<div><b>{esc(st["best"] or "-")}</b><span>Fastest win</span></div></div>{last_html}</div>'
         )
     for n in pending:
         cards.append(
-            f'<div class="card horse">{media_html(cfg, n)}<span class="new">New to the barn</span><h3>{esc(n.title())}</h3>'
+            f'<div class="card horse">{media_html(cfg, n)}<span class="new">New to the barn</span><h3>{horse_link(n)}</h3>'
             '<div class="pedi">Race record loading soon</div>'
             '<div class="last" style="border:0;padding-top:0;margin-top:0">First starts will appear here automatically as soon as results post.</div></div>'
         )
-    own_cfg = cfg.get("ownership", {})
-    listed = {n: share_pct(cfg, n) for n in own_cfg.get("available", {}) if share_pct(cfg, n) is not None}
+    for h in roster:
+        name = h["name"]
+        st = horse_stats(h)
+        rows = [r for r in all_rows if r["horse"] == name]
+        entries = [r for r in upcoming if r["horse"].upper() == name.upper()]
+        pct = share_pct(cfg, name)
+        offer = f'<a class="btn" href="owners.html#calc-{profile(name)[:-5]}">Explore shares · {pct_txt(pct)} open</a>' if pct else ""
+        pedigree = " × ".join(esc(x.title()) for x in (h.get("sire"),h.get("dam")) if x)
+        summary = f'{st["starts"]} starts · {st["w"]} wins · {st["p"]} seconds · {st["s"]} thirds'
+        title = string.capwords(name.lower())
+        body = f"""<section><div class="wrap cols"><div><a href="horses.html">← The horses</a>
+        <h1 class="runner">{esc(title)}</h1><p>{pedigree}</p>
+        <div class="eyebrow">Recorded starts with the stable</div><p>{summary}</p>
+        <p>Fastest recorded win &nbsp; <b>{esc(st["best"] or "—")}</b></p>{offer}</div>
+        <div>{media_html(cfg,name)}</div></div></section>
+        <section class="alt"><div class="wrap"><h2>Next start</h2>{upcoming_block(entries)}</div></section>
+        <section><div class="wrap"><h2>Race history</h2>
+        <p class="sub">Race times show the winning time. Scratches are excluded from start totals.</p>
+        {results_table(rows)}</div></section>"""
+        (out_p / profile(name)).write_text(page(cfg, title+" | Scott Betts Racing",body,"horses",title+" at The Meadows stable. "+summary+". See entries and charts."))
+
     legend = ""
     if any(v > 0 for v in listed.values()):
         legend = (
@@ -378,7 +433,7 @@ def main():
         )
     horses_body = f"""
 <div class="page-head"><div class="wrap"><div class="eyebrow">The barn</div><h1>The <span class="grad">Horses</span></h1></div></div>
-<section><div class="wrap"><p class="sub">Current members of the stable. Records reflect starts this season.</p>{legend}
+<section><div class="wrap"><p class="sub">Current members of the stable. Select a horse for entries and recorded results. Fastest wins reflect only races shown here.</p>{legend}
 <div class="grid">{"".join(cards) or '<p class="note">Roster coming soon.</p>'}</div></div></section>{contact}"""
     (out_p / "horses.html").write_text(page(cfg, "The Horses | " + cfg["name"], horses_body, "horses"))
 
@@ -392,7 +447,7 @@ def main():
             else ""
         )
         win_cards.append(
-            f'<div class="card win-card"><h3>{esc(r["horse"].title())}</h3>'
+            f'<div class="card win-card"><h3>{horse_link(r["horse"])}</h3>'
             f'<div class="m">{fmt_date(r["date"])} &middot; {esc(r.get("track"))} &middot; Race {esc(r.get("race"))}'
             f'{" &middot; " + esc(r.get("driver")) if r.get("driver") else ""}</div>'
             f'<div class="t">Won in {esc(t)}</div>{link}</div>'
@@ -416,14 +471,15 @@ def main():
 <div class="page-head"><div class="wrap"><div class="eyebrow">Entries &middot; Replays &middot; Results</div><h1>Race <span class="grad">Day</span></h1>
 <div class="jump">{"".join(f'<a href="#{k}">{v}</a>' for k, v in jumps)}</div></div></div>
 <section id="entries"><div class="wrap"><div class="eyebrow">Coming up</div><h2>Upcoming Entries</h2>
-<p class="sub">Horses entered to race in the coming days. Updated daily from TrackMaster.</p>
+<p class="sub">Horses entered to race in the coming days. From the latest TrackMaster feed.</p>
 {upcoming_block(upcoming)}</div></section>
 <section id="replays" class="alt"><div class="wrap"><div class="eyebrow">Relive it</div><h2>Win Circle</h2>
-<p class="sub">Every winner this season. Each button opens the TrackMaster chart, which has the video replay.</p>
+<p class="sub">Recent wins by the current roster. Open a TrackMaster chart for replay options.</p>
 <div class="wins">{"".join(win_cards) or '<p class="note">No wins yet this season.</p>'}</div></div></section>
 {vid_html}
-<section id="results"{' class="alt"' if vids else ''}><div class="wrap"><div class="eyebrow">Every start, every week</div><h2>Race Results</h2>
-<p class="sub">{len(raced)} starts, {len(wins)} wins this season. Winners are highlighted. Click Chart for the full TrackMaster race chart and replay.</p>
+<section id="results"{' class="alt"' if vids else ''}><div class="wrap"><div class="eyebrow">Current roster</div><h2>Race Results</h2>
+<p class="sub">{len(raced)} starts, {len(wins)} wins in the available records. Race time is the winning time, not each horse’s individual time.</p>
+<div class="filters" hidden><label>Horse <select id="horse-filter"></select></label><label>Track <select id="track-filter"></select></label><span role="status"></span></div>
 {results_table(all_rows)}</div></section>{contact}"""
     (out_p / "racing.html").write_text(page(cfg, "Race Day | " + cfg["name"], racing_body, "racing",
         "Upcoming entries, race results and replays for the Scott Betts stable.", jump_css))
@@ -439,7 +495,11 @@ def main():
 <section><div class="wrap about">
 {photo_html(cfg)}
 <div class="story">{story_html(cfg) or '<p class="note">Scott\'s story is coming soon.</p>'}</div>
-</div></section>{contact}"""
+</div></section>
+<section class="alt" id="training"><div class="wrap"><div class="eyebrow">At The Meadows</div><h2>Training with Scott</h2>
+<div class="grid"><article class="card"><h3>In the barn</h3><p>Scott trains the horses and does his own shoeing. If you’re sending a horse, start with its recent starts, soundness history and current shoeing.</p></article>
+<article class="card"><h3>On the track</h3><p>Jog miles, faster training sets and recovery days all fit around the next race. Ask Scott what he would plan for your horse’s first few weeks.</p></article>
+<article class="card"><h3>For owners</h3><p>Follow your horse’s entries and results here. For a conversation about training availability and fees, <a href="owners.html#inquire">contact the stable</a>.</p></article></div></div></section>{contact}"""
     (out_p / "about.html").write_text(page(cfg, "Meet Scott | " + cfg["name"], about_body, "about"))
 
     # ---------- become an owner ----------
@@ -451,18 +511,7 @@ def main():
         rate_f = None
     def money(v):
         return f"${v:,.2f}".replace(".00", "")
-    examples = ""
-    if rate_f:
-        ex_rows = "".join(
-            f'<tr><td><b>{s}%</b></td><td>{money(rate_f * s / 100)}</td><td>{money(rate_f * s / 100 * 30)}</td></tr>'
-            for s in (1, 5, 10, 25, 50)
-            if s >= float(min_share)
-        )
-        examples = (
-            '<div class="scroll" style="margin-top:18px"><table style="min-width:0"><thead><tr><th>Your share</th><th>Training per day</th>'
-            f'<th>Training per 30 days</th></tr></thead><tbody>{ex_rows}</tbody></table></div>'
-            f'<p class="note">Based on the {money(rate_f)}/day training rate. The horse\'s other expenses are split the same way.</p>'
-        )
+    examples = '<p>Budget separately for veterinary care, shoeing, shipping and race fees. Ask for the horse’s current terms before deciding.</p>'
     by_name = {h["name"].upper(): h for h in horses}
     avail_cards = []
     for n, v in sorted(listed.items(), key=lambda kv: -kv[1]):
@@ -472,13 +521,29 @@ def main():
         rec = ""
         if h:
             st = horse_stats(h)
-            rec = f'<div class="note">{st["starts"]} start{"" if st["starts"] == 1 else "s"} &middot; {st["w"]} win{"" if st["w"] == 1 else "s"} &middot; best {esc(st["best"] or "-")}</div>'
+            rec = f'<div class="note">{st["starts"]} start{"" if st["starts"] == 1 else "s"} &middot; {st["w"]} win{"" if st["w"] == 1 else "s"} &middot; fastest win {esc(st["best"] or "-")}</div>'
+        price = own_cfg.get("valuations", {}).get(n)
+        calc = f"""<div class="calculator" data-rate="{rate_f}" data-price="{esc(price)}">
+        <label>Your share <output>{min_share}%</output>
+        <input type="range" min="{min_share}" max="{v}" step="1" value="{min_share}"></label>
+        <dl><dt>Purchase price</dt><dd>Ask the stable</dd><dt>Training · 30 days</dt><dd>—</dd>
+        <dt>Training · 365 days</dt><dd>—</dd></dl>
+        <label>Other monthly costs for the whole horse ($)
+        <input type="number" min="0" step="any" placeholder="Optional estimate"></label>
+        <p>Estimated 30-day cost <strong>—</strong></p>
+        <small>Excludes purchase. Only training is included unless you enter other expenses.</small>
+        <details class="calc-purse"><summary>What if the horse earns purse money?</summary>
+        <label>Hypothetical gross earnings for this horse ($)
+        <input type="number" min="0" step="any" placeholder="Horse’s portion of the purse"></label>
+        Your gross share before fees or expenses <b>—</b>
+        <p class="note">Use the horse’s payout, not the total race purse. Earnings are never guaranteed.</p></details></div>""" if rate_f else ""
         avail_cards.append(
-            f'<div class="card horse">{media_html(cfg, n)}<h3>{esc(n.title())}</h3>{rec}'
-            f'<a class="play" href="owners.html?horse={quote(n.title())}#inquire">Ask about {esc(pct_txt(v))}</a></div>'
+            f'<article id="calc-{profile(n)[:-5]}" class="card horse stake"><div>{media_html(cfg,n)}<h3>{horse_link(n)}</h3>{rec}'
+            f'<p><a href="{profile(n)}">See races and pedigree →</a></p></div><div>{calc}'
+            f'<a class="btn ask" data-name="{esc(n.title())}" href="owners.html?horse={quote(n.title())}#inquire">Ask about shares</a></div></article>'
         )
     avail_html = (
-        f'<div class="grid">{"".join(avail_cards)}</div>' if avail_cards else
+        f'<div class="opportunities">{"".join(avail_cards)}</div>' if avail_cards else
         '<div class="card"><p class="note" style="margin:0">Shares open up as new horses join the barn. '
         'Send us a note below and we will tell you what is available right now.</p></div>'
     )
@@ -493,7 +558,7 @@ def main():
     steps = [
         ("Pick a horse", "Browse the barn and pick the horse you want in on, or tell us your budget and we will suggest one."),
         ("Choose your share", f"Own as little as {esc(min_share)}% or as much as is available. Your share sets your part of the costs and the purse money."),
-        ("Get licensed", "Owners need to be licensed to race. We walk you through the paperwork so it is quick and painless."),
+        ("Get licensed", "Owners need to be licensed to race. We help you work through the paperwork."),
         ("Enjoy race day", "Follow every start, get updates from the barn, and join us in the winner's circle when your horse wins."),
     ]
     steps_html = "".join(
@@ -510,31 +575,23 @@ def main():
         '.own-form input:focus,.own-form select:focus,.own-form textarea:focus{outline:none;border-color:var(--flame2)}'
         '@media(max-width:620px){.own-form{grid-template-columns:1fr}}section[id]{scroll-margin-top:90px}</style>'
     )
-    owners_js = (
-        "<script>(function(){var f=document.getElementById('own-form');if(!f)return;"
-        "var q=new URLSearchParams(location.search).get('horse');if(q){var s=f.horse;"
-        "for(var i=0;i<s.options.length;i++){if(s.options[i].text.toLowerCase()===q.toLowerCase()){s.selectedIndex=i;}}}"
-        "f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);"
-        "var body='Name: '+d.get('name')+'\\nEmail: '+d.get('email')+'\\nPhone: '+(d.get('phone')||'')+"
-        "'\\nHorse: '+d.get('horse')+'\\nShare size: '+(d.get('share')||'')+'\\n\\n'+(d.get('msg')||'');"
-        f"location.href='mailto:{email}?subject='+encodeURIComponent('Ownership inquiry: '+d.get('horse'))+'&body='+encodeURIComponent(body);"
-        "});})();</script>"
-    )
     form_html = (
-        f'<form id="own-form" class="own-form card">'
-        '<label>Name<input name="name" required autocomplete="name"></label>'
+        f'<form action="/api/inquiry" method="post" id="own-form" class="own-form card">'
+        '<label class="form-trap" aria-hidden="true">Leave blank<input name="website" tabindex="-1" autocomplete="off"></label><label>Name<input name="name" required autocomplete="name"></label>'
         '<label>Email<input name="email" type="email" required autocomplete="email"></label>'
         '<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>'
         f'<label>Horse<select name="horse"><option>Any horse / not sure yet</option>{opts}</select></label>'
         f'<label class="full">Share size you have in mind<input name="share" placeholder="e.g. {esc(min_share)}%, 10%, or a monthly budget"></label>'
         '<label class="full">Questions<textarea name="msg" placeholder="Anything you want to know"></textarea></label>'
         '<div class="full"><button class="btn" type="submit" style="border:0;cursor:pointer">Send inquiry</button>'
-        '<span class="note">Opens your email app with your details filled in.</span></div></form>'
+        '<span class="note" role="status">If delivery is unavailable, you can open a prepared email instead.</span></div></form>'
     ) if email else ""
     owners_body = f"""
 <div class="page-head"><div class="wrap"><div class="eyebrow">Fractional racehorse ownership</div><h1>Become an <span class="grad">Owner</span></h1>
 <p class="tag" style="color:#d6d4cd;max-width:640px;margin:16px 0 24px">Own a piece of a Standardbred racing at The Meadows and Northfield Park, with shares starting at just {esc(min_share)}%. You get the race-day thrill without carrying a whole horse yourself.</p>
 <a class="btn" href="#available">See available shares</a><a class="btn alt" href="#inquire">Ask a question</a></div></div>
+<section id="available"><div class="wrap"><div class="eyebrow">Open now</div><h2>Available Shares</h2>
+<p class="sub">Horses with shares open for purchase. The red ring shows how much of each horse is available.</p>{avail_html}</div></section>
 <section><div class="wrap"><div class="eyebrow">How it works</div><h2>Four Steps to the Winner's Circle</h2>
 <p class="sub">Scott trains every horse himself, and the family runs the barn. Owners get straight answers and real updates.</p>
 <div class="own-steps">{steps_html}</div></div></section>
@@ -543,11 +600,9 @@ def main():
 {examples}</div>
 <div><div class="eyebrow">Good to know</div><h2>Why Own a Share</h2><div class="card"><p style="margin-top:0">&#10003; Shares as small as {esc(min_share)}%</p><p>&#10003; One trainer, hands-on with every horse</p><p>&#10003; Results and entries posted here automatically</p><p style="margin-bottom:0">&#10003; Racing at The Meadows and Northfield Park</p></div>
 <p class="note">Racing carries real risk. Purses are never guaranteed, and a horse can earn less than it costs to keep.</p></div></div></section>
-<section id="available"><div class="wrap"><div class="eyebrow">Open now</div><h2>Available Shares</h2>
-<p class="sub">Horses with shares open for purchase. The red ring shows how much of each horse is available.</p>{avail_html}</div></section>
 <section id="inquire" class="alt"><div class="wrap"><div class="eyebrow">Let's talk</div><h2>Get in Touch</h2>
 <p class="sub">Tell us what you are interested in and we will follow up with the details on that horse.{(" " + " or ".join(reach) + ".") if reach else ""}</p>
-{form_html}</div></section>{owners_js}"""
+{form_html}</div></section>"""
     (out_p / "owners.html").write_text(page(cfg, "Become an Owner | " + cfg["name"], owners_body, "owners",
         f"Own a share of a Scott Betts-trained Standardbred racehorse. Fractional shares from {min_share}%, training at ${rate}/day.", owners_css))
 
