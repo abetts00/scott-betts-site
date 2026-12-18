@@ -1,27 +1,27 @@
-ELLA JO 2026-12-12 race 10
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=NFLD&date=20261212&race=10&cardid=6&key=7da3619462e46479c3130eae89aa6414&source=stable
+EMERALD'S LEGACY 2026-12-17 race 4
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261217&race=4&cardid=5&key=93645d817f2f679e3f10c823120c11a4&source=stable
 
-Race #10 at Northfield Park on December 12th, 2026
-Northfield Park - December 12th, 2026 - Race #10 - Late Betting
+Race #4 at The Meadows on December 17th, 2026
+The Meadows - December 17th, 2026 - Race #4 - Early Betting
 No video replay for this race available
 Distance
 1 mile
 Gait
-Pace
+Trot
 Purse
-$11,500
+$20,000
 Class
-FMNW5000L4
+OPEN HCP
 CR
-83
+94
 Off Time
-9:30 PM
+2:09 PM
 Condition
 Fast
 Temp
-44
+39
 Variant
--1
+3
 P#
 Horse
 PP
@@ -44,174 +44,111 @@ Pace 1
 Pace 2
 Pace 3
 Pace 4
-9
-Ribbon Ridge
-[9
-4-4¼
-2-1°
-2-¾°
-2-½
-1-1¼
-1:54.4
-29.4
-5.30
-Ciocca, John Jr
-Millner, Jessica
-81
-87
-85
-78
-74
-2
-Survivin Fire
-2
-1-1°
-1-1
-1-¾
-1-½
-2-1¼
-1:55.0
-30.1
-*1.10
-L
-Noble, Daniel
-Davis, Lorie
-78
-103
-70
-75
-65
-1
-Jk My Girl
-1
-3-2½
-4-2¾°
-4-2½°
-4-2¾
-3-1½
-1:55.0
-29.4
-5.00
-L
-Smithpeters, Sean
-Smithpeters, Sean
-78
-93
-69
-76
-74
-4
-Ella Jo
-4
-6-8¾
-6-5°
-6-4¼°
-6-4¾
-4-2¾
-1:55.2
-29.3
-2.90
-L
-Widger, Samuel
-Betts, Scott
-77
-68
-85
-78
-75
-5
-Major Megan
-5
-2-1
-3-1¼
-3-1½
-3-2½
-5-2¾
-1:55.2
-30.1
-11.90
-L
-Merriman, Aaron
-Kreiser, Cory
-77
-99
-69
-74
-65
 6
-Rockabillycockshut
-6
-7-10½
-7-7¼
-7-5¼
-7-5¾
-6-2¾
-1:55.2
-29.2
-32.30
-Rhoades, Braiden
-Roegner, Jessica
-78
-62
-84
-84
-80
-8
-Tiffany Blue
-8
-9-14¼
-9-10¾
-9-7¼
-8-6½
-7-3¼
-1:55.2
-29.1
-36.90
-Irvine, Justin
-Oliverio, John
-$21,750
-79
-48
-87
+Prince Of Honor
+5
+3-2½
+2-1½
+2-1½
+ip1-1
+1-2¼
+1:53.1
+28.0
+3.00
+L
+Wrenn, Ronnie Jr
+Burke, Ronald
+94
+91
 92
 88
-3
-Mollys Ace N
-3
-5-6¾
-5-3¾
-5-3¼
-5-4¾
-8-4
-1:55.3
-30.1
-30.90
+105
+2
+Sforza
+1
+4-4
+3-3
+3-2
+3-1½
+2-2¼
+1:53.3
+28.2
+18.10
 L
-Sugg, Kurt
-Deyermand, Cory
-76
-77
-83
-78
-67
+Indof, Jeremy
+Bercury, William
+92
+85
+92
+92
+99
+4
+Wild Bill Kelso
+3
+1-1½
+1-1½
+1-1½
+ip2-1
+3-3¼
+1:53.4
+29.0
+4.10
+L
+Palone, David
+Presto, Brandon
+91
+102
+88
+88
+87
+5
+Emerald's Legacy
+4
+5-5½
+4-4½
+4-3
+4-3½
+4-4¼
+1:54.0
+28.3
+9.30
+L
+Irvine, Justin
+Betts, Scott
+90
+79
+92
+94
+95
+3
+Southwind Caspian
+2
+xip6-13½
+5-10½
+5-ds
+5-ds
+5-28½
+1:58.4
+22.00
+†
+Burke, Brad
+Burke, Ronald
+66
+48
+100
 7
-Shesalljackedup
-7
-8-12¾
-8-8¾
-8-6°
-9-6¾
-9-4½
-1:55.3
-29.3
-65.20
-Ebersole, Logan
-Justice, Roy
-77
-54
-89
-89
-78
+Winslow
+6
+x2x-1½°
+x6x-ds
+6-ds
+6-ds
+6-ds
+*0.70
+L
+Merriman, Aaron
+Kahrig, Dana
+96
 1st Call
 2nd Call
 3rd Call
@@ -221,49 +158,52 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-27.1
-56.2
+27.4
+56.4
 1:24.4
-1:54.4
+1:53.1
 Splits
-27.1
-29.1
+27.4
+29.0
+28.0
 28.2
-30.0
 Winner
-#9 Ribbon Ridge (7, M, Artspeak - Winbak Speedi - Riverboat King)
+#6 Prince Of Honor (6, G, Walner - Princess Aurora - Cantab Hall)
 Scratches
-None
+#1 Jet Hill (Sick)
 P#
 Horse
 Win
 Place
 Show
-9
-Ribbon Ridge
-12.60
+6
+Prince Of Honor
+8.00
 5.00
 3.40
 2
-Survivin Fire
-2.60
-2.20
-1
-Jk My Girl
+Sforza
+12.20
+6.80
+4
+Wild Bill Kelso
 3.20
-WPS Pool $13,590
+WPS Pool $8,702
 Wager
 Payoff
 Pool
 Exacta
-(9/2 $22.80)
-$13,840
+(6/2 $74.00)
+$12,631
 Trifecta
-(9/2/1 $70.10)
-$14,423
-Pick Five-Pick 5
-(6/7/1/1,3/9 $387.70)
-$7,979
-20 Cent Super - High Five-Pentafecta
-(9/2/1/4/5 $147.90)
-$10,304
+(6/2/4 $249.80)
+$9,131
+Superfecta
+(6/2/4/5 $56.98)
+$8,156
+Rolling Double-Daily Double
+(6/6 $80.40)
+$1,480
+50 Cent Pick-4-Pick 4
+(1/2/6/6 $1,621.75)
+$7,764
