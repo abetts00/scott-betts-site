@@ -29,6 +29,12 @@ class StableTests(unittest.TestCase):
         y = build.trainer_totals(horses, None, "2026-12-20", 2027)
         self.assertEqual((y["starts"], y["seconds"], y["earnings"], y["last"]), (2, 1, 3000, "2027-01-04"))
 
+    def test_owner_portal_link_in_nav(self):
+        cfg = {"name": "Test Stable", "ownerPortalUrl": "http://portal.example/owner/login?t=1"}
+        page = build.page(cfg, "Title", "", "home")
+        self.assertIn('<a href="http://portal.example/owner/login?t=1" class="portal">Owner Portal</a>', page)
+        self.assertNotIn("Owner Portal", build.page({"name": "Test Stable"}, "Title", "", "home"))
+
     def test_links_and_duplicate_guard(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)

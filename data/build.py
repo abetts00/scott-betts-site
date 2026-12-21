@@ -129,6 +129,10 @@ def page(cfg, title, body, active, desc="", extra_head=""):
     links = "".join(
         f'<a href="{h}" class="{"on" if k == active else ""}">{lbl}</a>' for h, lbl, k in NAV
     )
+    # Current owners sign in to the billing portal (invoices, payments) here.
+    portal = (cfg.get("ownerPortalUrl") or "").strip()
+    if portal:
+        links += f'<a href="{esc(portal)}" class="portal">Owner Portal</a>'
     soc = socials_html(cfg)
     return f"""<!doctype html>
 <html lang="en"><head>

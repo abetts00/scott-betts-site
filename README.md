@@ -36,6 +36,13 @@ ownership, keyed by the exact available horse name with a numeric whole-horse
 valuation in dollars. Missing values display Ask the stable. Check expenses
 and availability before release.
 
+## Owner Portal link
+
+`ownerPortalUrl` in data/config.json adds an "Owner Portal" link to the end of the
+menu on every page. It points to the owner login page of the billing app. Keep the
+`?t=` value: it selects this stable, so owners type only an email and a password.
+Remove the setting to hide the link.
+
 ## Delivery
 
 Set RESEND_API_KEY, INQUIRY_FROM (verified sender) and INQUIRY_TO (barn inbox)
