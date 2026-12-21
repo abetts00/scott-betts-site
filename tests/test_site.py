@@ -16,6 +16,19 @@ class StableTests(unittest.TestCase):
         self.assertEqual((record["best"],record["starts"],record["w"]), ("1:56.0",3,2))
         self.assertIsNone(build.horse_stats({"starts":rows[:1]})["best"])
 
+    def test_trainer_totals(self):
+        horses = [{"starts": [
+            {"date": "2026-12-20", "finish": "1st", "purse": 9000},
+            {"date": "2026-12-23", "finish": "1st", "purse": 10000},
+            {"date": "2027-01-02", "finish": "2nd", "purse": 12000},
+            {"date": "2027-01-03", "finish": "Scratched", "purse": None},
+            {"date": "2027-01-04", "finish": "4th", "purse": None}]}]
+        base = {"starts": 10, "wins": 2, "seconds": 1, "thirds": 1, "earnings": 1000}
+        t = build.trainer_totals(horses, base, "2026-12-20")
+        self.assertEqual((t["starts"], t["wins"], t["seconds"], t["earnings"], t["missingPurse"]), (13, 3, 2, 9000, 1))
+        y = build.trainer_totals(horses, None, "2026-12-20", 2027)
+        self.assertEqual((y["starts"], y["seconds"], y["earnings"], y["last"]), (2, 1, 3000, "2027-01-04"))
+
     def test_links_and_duplicate_guard(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)

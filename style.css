@@ -71,3 +71,9 @@ h1,h2,h3,.stat b,.rec b,.runner,.cover h1{font-weight:400;letter-spacing:.02em}
 .calculator input[type=range]{min-height:28px}
 .calc-purse{margin-block:14px}
 .form-trap{position:absolute;left:-10000px}
+/* Career and season totals */
+.stats.five{border-bottom:0}.stats.five+.stats{border-top:1px solid var(--line)}
+@media(min-width:720px){.stats.five .wrap{grid-template-columns:repeat(5,1fr)}}
+.stats.five .stat:last-child{grid-column:1/-1;border-left:0;border-top:1px solid var(--line)}
+@media(min-width:720px){.stats.five .stat:last-child{grid-column:auto;border-left:1px solid var(--line);border-top:0}}
+.stats.five .stat:last-child b{font-size:clamp(2.2rem,3.6vw,3.2rem)}

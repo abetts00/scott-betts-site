@@ -60,6 +60,38 @@ def horse_stats(h):
             best = ft
     return {"starts": len(starts), "w": w, "p": p, "s": sh, "best": best}
 
+# Purse share by finish (1st-5th) used to estimate earnings for starts after the baseline.
+PURSE_SPLIT = {1: .50, 2: .25, 3: .12, 4: .08, 5: .05}
+
+def trainer_totals(horses, base=None, since=None, year=None):
+    """Add up feed starts after `since` (ISO date), optionally only in `year`, on top of `base`.
+    Starts with a paying finish but no purse on file are counted, with their earnings left out."""
+    base = base or {}
+    t = {k: int(base.get(k, 0) or 0) for k in ("starts", "wins", "seconds", "thirds", "earnings")}
+    t["missingPurse"], t["last"] = 0, None
+    for h in horses:
+        for s in h.get("starts", []):
+            d = s.get("date", "")
+            if is_scratch(s.get("finish")) or (since and d <= since) or (year and d[:4] != str(year)):
+                continue
+            pl = place(s.get("finish"))
+            t["starts"] += 1
+            for n, key in ((1, "wins"), (2, "seconds"), (3, "thirds")):
+                t[key] += pl == n
+            if pl in PURSE_SPLIT:
+                if s.get("purse"):
+                    t["earnings"] += round(s["purse"] * PURSE_SPLIT[pl])
+                else:
+                    t["missingPurse"] += 1
+            t["last"] = max(t["last"] or d, d)
+    return t
+
+def totals_band(t, label):
+    tiles = [(f"{t['starts']:,}", "Starts"), (f"{t['wins']:,}", "Wins"), (f"{t['seconds']:,}", "Seconds"),
+             (f"{t['thirds']:,}", "Thirds"), (f"${t['earnings']:,}", "Purses")]
+    cells = "".join(f'<div class="stat"><b>{esc(a)}</b><span>{esc(b)}</span></div>' for a, b in tiles)
+    return f'<div class="stats five"><div class="wrap">{cells}</div><div class="scope">{label}</div></div>'
+
 ICONS = {
     "facebook": '<svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.45 18.63.07 12 .07S0 5.45 0 12.07c0 5.99 4.39 10.95 10.13 11.85v-8.39H7.08v-3.47h3.05V9.43c0-3.01 1.79-4.67 4.53-4.67 1.31 0 2.69.24 2.69.24v2.95h-1.52c-1.49 0-1.96.93-1.96 1.87v2.25h3.33l-.53 3.47h-2.8v8.39C19.61 23.03 24 18.06 24 12.07z"/></svg>',
     "instagram": '<svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>',
@@ -356,7 +388,22 @@ def main():
         <h2>{horse_link(w['horse'])}</h2>{esc(w.get('track'))} · Race {esc(w.get('race'))} · {esc(final_time(w.get('time')))}</div>
         <a class="btn alt" href="racing.html#replays">Winner’s circle →</a></article>"""
     next_up = f'<h2>Next to race</h2>{upcoming_block(upcoming[:4])}' if upcoming else ""
-    stats_html = '<div class="stats"><div class="wrap">' + "".join(f'<div class="stat"><b>{esc(a)}</b><span>{esc(b)}</span></div>' for a, b in tiles)
+    totals_html = ""
+    career = cfg.get("careerBaseline")
+    if career:
+        since = career["asOf"]
+        all_starts = data.get("horses", [])  # every Betts start on file, current roster or not
+        ct = trainer_totals(all_starts, career, since)
+        thru = fmt_date(max(ct["last"] or since, since))
+        totals_html += totals_band(ct, f"Scott Betts career as trainer · through {thru}")
+        yr = today.year
+        if yr > int(since[:4]):
+            yt = trainer_totals(all_starts, cfg.get("yearBaselines", {}).get(str(yr)), since, yr)
+            label = f"{yr} season · through {fmt_date(yt['last'])}" if yt["last"] else f"{yr} season · first start coming soon"
+            totals_html += totals_band(yt, label)
+        if ct["missingPurse"]:
+            print(f"career totals: {ct['missingPurse']} paying starts have no purse on file yet")
+    stats_html = totals_html + '<div class="stats"><div class="wrap">' + "".join(f'<div class="stat"><b>{esc(a)}</b><span>{esc(b)}</span></div>' for a, b in tiles)
     home = f"""
 <div class="cover">
 <div class="finish"><img src="memoriam/phoenix-winning.jpg" alt="Phoenix Warrior N winning on a snowy track" fetchpriority="high">

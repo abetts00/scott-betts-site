@@ -17,6 +17,17 @@ The build rejects duplicate starts and duplicate profile paths. Keep pendingHors
 updated for active horses outside the rolling window. Profiles use the horse name
 for the URL. Review retired profiles for stale offers when removing a horse.
 
+## Career and season totals
+
+`careerBaseline` in data/config.json holds Scott's official lifetime totals as of
+its `asOf` date (starts, wins, seconds, thirds, earnings in whole dollars). The home
+page adds every non-scratched Betts start in data.json dated after `asOf`. Earnings
+for those starts are estimated as 50/25/12/8/5% of the race purse for 1st-5th.
+From January 1 of the following year a season band counts that year's starts.
+To true up with official USTA numbers, replace the baseline and move `asOf` to the
+date those numbers run through. An optional `yearBaselines` mapping
+(e.g. "2027": {...}) sets a season's starting point when trueing up mid-year.
+
 ## Ownership
 
 The ownership config uses percentage points for available and minShare.
