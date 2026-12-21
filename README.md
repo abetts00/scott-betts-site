@@ -43,6 +43,9 @@ menu on every page. It points to the owner login page of the billing app. Keep t
 `?t=` value: it selects this stable, so owners type only an email and a password.
 Remove the setting to hide the link.
 
+The link took the place of "Meet Scott" in the menu. The about page (about.html)
+is still built; the home page links to it with "Read Scott's story" by his photo.
+
 ## Delivery
 
 Set RESEND_API_KEY, INQUIRY_FROM (verified sender) and INQUIRY_TO (barn inbox)

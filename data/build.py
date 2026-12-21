@@ -122,7 +122,8 @@ NAV = [
     ("racing.html", "Race Day", "racing"),
     ("owners.html", "Become an Owner", "owners"),
     ("memoriam.html", "In Memoriam", "memoriam"),
-    ("about.html", "Meet Scott", "about"),
+    # about.html ("Meet Scott") is not in the menu: the Owner Portal link takes
+    # its place. The home page links to it ("Read Scott's story" by his photo).
 ]
 
 def page(cfg, title, body, active, desc="", extra_head=""):

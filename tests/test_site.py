@@ -34,6 +34,18 @@ class StableTests(unittest.TestCase):
         page = build.page(cfg, "Title", "", "home")
         self.assertIn('<a href="http://portal.example/owner/login?t=1" class="portal">Owner Portal</a>', page)
         self.assertNotIn("Owner Portal", build.page({"name": "Test Stable"}, "Title", "", "home"))
+        # Owner Portal replaces "Meet Scott" in the menu.
+        nav = re.search(r"<nav>(.*?)</nav>", page).group(1)
+        self.assertNotIn("about.html", nav)
+        self.assertTrue(nav.endswith("Owner Portal</a>"))
+
+    def test_about_page_still_linked_from_home(self):
+        with TemporaryDirectory() as tmp:
+            with patch("sys.argv", ["build", "data/data.json", "data/config.json", tmp]):
+                build.main()
+            root = Path(tmp)
+            self.assertTrue((root / "about.html").exists())
+            self.assertIn('<a class="btn" href="about.html">Read Scott\'s story</a>', (root / "index.html").read_text())
 
     def test_links_and_duplicate_guard(self):
         with TemporaryDirectory() as tmp:
