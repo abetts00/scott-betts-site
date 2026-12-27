@@ -1,27 +1,27 @@
-PUNCHIN PREACHER 2026-12-26 race 4
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261226&race=4&cardid=5&key=6014f0f2c3cbfcb2236aadf41afaab26&source=stable
+ELLA JO 2026-12-26 race 13
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=NFLD&date=20261226&race=13&cardid=6&key=3e12441a01ecfb5502e60c5ccfb2a08a&source=stable
 
-Race #4 at The Meadows on December 26th, 2026
-The Meadows - December 26th, 2026 - Race #4 - Early Betting
-No video replay for this race available
+Race #13 at Northfield Park on December 26th, 2026
+Northfield Park - December 26th, 2026 - Race #13 - Late Betting
+Purchase the video replay of this race (TrackMaster Race Replays account required)
 Distance
 1 mile
 Gait
-Trot
+Pace
 Purse
-$10,500
+$15,000
 Class
-NW2EXTPM
+NW2000PSLC
 CR
-71
+83
 Off Time
-2:06 PM
+10:50 PM
 Condition
 Fast
 Temp
-45
+43
 Variant
-3
+-4
 P#
 Horse
 PP
@@ -44,145 +44,175 @@ Pace 1
 Pace 2
 Pace 3
 Pace 4
-4
-Rt Gratitude
-4
-3-3
-3-3
-4-3¼
-3-¾
-1-½
-1:57.3
-29.2
-20.60
-Walters, Justin
-Shaw, Jason
-73
-86
-64
-60
-81
-3
-Punchin Preacher
-3
-2-1½
-2-1½
-3-1¾
-4-1¾
-2-½
-1:57.3
-29.4
-*1.00
-L
-†
-Bateson, Case
-Betts, Scott
-73
-92
-65
-60
-74
-7
-Buckeye Baron
-7
-4-4½
-4-4½
-2-¾°
-2-¼
-3-2
-1:58.0
-30.1
-5.00
-L
-†
-Merriman, Aaron
-Pirillo, Justin
-72
-81
-65
-76
-64
-5
-Bridge To Dallars
-5
-1-1½°
-1-1½
-1-¾
-1-¼
-4-2
-1:58.0
-30.2
-1.50
-L
-†
-Brown, Brady
-Simpson, Dirk
-71
-98
-64
-60
-60
-1
-Navigator One
-1
-5-6
-5-6
-5-5¼
-5-5¼
-5-5¼
-1:58.3
-30.0
-12.60
-Zendt, Brian
-Mullett, Justin
-68
-74
-65
-64
-68
-8
-Sounder
-8
-6-7½
-6-7½
-6-6¾
-6-5¾
-6-5¾
-1:58.4
-29.4
-109.90
-L
-Plano, Luke
-Keith, Todd
-69
-70
-66
-65
-74
-6
-Rt Smooth Sailing
-6x
-7-ds
-7-ds
-7-ds
-7-ds
-7-ds
-123.40
-L
-Mullett, Justin
-Mullett, Justin
 2
-Julius Spirit
-x2x
-x8x-ds
-x8-ds
-8-ds
-8-ds
-8-ds
-23.40
-†
+Jumpingjoy N
+2
+1-1½
+1-1½
+1-1½
+1-1½
+1-1¼
+1:54.1
+28.1
+*0.50
+L
 Irvine, Justin
-Andrews, Sarah
+Schillaci, Samuel
+79
+76
+63
+76
+102
+1
+Pams For Real
+1
+2-1½
+2-1½
+2-1½
+2-1½
+2-1¼
+1:54.2
+28.1
+5.90
+L
+Sugg, Kurt
+Miller, Edward
+78
+70
+63
+76
+103
+4
+Not That Hillary
+4
+3-2¾
+4-2¾
+4-2¾
+3-2¾
+3-2
+1:54.3
+28.0
+29.30
+St Louis, Marc Jr
+Currie, Stacey
+77
+65
+63
+76
+105
+5
+Coz Im Special
+5
+6-6¾
+5-3½°
+5-2¾°
+5-4
+4-6
+1:55.2
+28.4
+5.40
+L
+Ciocca, John Jr
+Deyermand, Cory
+73
+49
+76
+79
+89
+9
+Tequila Time
+[9
+4-4¼
+3-1½°
+3-1½°
+4-3½
+5-7
+1:55.3
+29.1
+6.60
+Noble, Daniel
+Roegner, Jessica
+73
+60
+75
+77
+82
+6
+Mikado
+6
+7-8
+7-4¾°
+7-4½°
+9-5¼
+6-7
+1:55.3
+28.3
+19.00
+L
+Day, James
+Day, James
+73
+44
+77
+78
+93
+3
+Blue Point
+3
+5-5½
+6-4
+6-4¼
+7-4¾
+7-7¼
+1:55.3
+28.4
+22.60
+L
+Miller, Lewayne
+Miller, Lewayne
+72
+54
+69
+75
+91
+8
+Nase Vira A
+8
+9-10½
+9-7½
+9-6¼°
+8-4¾
+8-7¼
+1:55.3
+28.2
+55.60
+L
+Merriman, Aaron
+Digati, Salvatore
+75
+35
+78
+84
+101
+7
+Ella Jo
+7
+8-9¼
+8-6
+8-5¾
+6-4¾
+9-7¾
+1:55.4
+28.3
+44.30
+L
+Angus, Tyler
+Betts, Scott
+74
+40
+78
+79
+97
 1st Call
 2nd Call
 3rd Call
@@ -192,17 +222,17 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-28.0
-58.1
-1:27.3
-1:57.3
+28.2
+57.4
+1:26.0
+1:54.1
 Splits
-28.0
-30.1
+28.2
 29.2
-30.0
+28.1
+28.1
 Winner
-#4 Rt Gratitude (4, M, Fordham Road - Blessings Counted - Muscle Massive)
+#2 Jumpingjoy N (6, M, Art Major - Jumpforjoy - Bettor's Delight)
 Scratches
 None
 P#
@@ -210,34 +240,31 @@ Horse
 Win
 Place
 Show
-4
-Rt Gratitude
-43.20
-11.00
-5.20
-3
-Punchin Preacher
-3.20
+2
+Jumpingjoy N
+3.00
 2.40
-7
-Buckeye Baron
-3.60
-WPS Pool $11,230
+2.10
+1
+Pams For Real
+4.20
+2.80
+4
+Not That Hillary
+6.00
+WPS Pool $16,166
 Wager
 Payoff
 Pool
 Exacta
-(4/3 $159.40)
-$13,212
+(2/1 $4.10)
+$19,370
 Trifecta
-(4/3/7 $597.60)
-$12,271
-20 Cent Superfecta
-(4/3/7/5 $92.44)
-$10,217
-Rolling Double-Daily Double
-(2/4 $118.80)
-$1,820
-50 Cent Pick-4-Pick 4
-(3/2/2/4 $737.65)
-$8,151
+(2/1/4 $24.00)
+$18,679
+50 Cent Pick 6
+(6/9/9/2/9/2 4 OF 6 $6.80)
+$1,241
+20 Cent Super - High Five-Pentafecta
+(2/1/4/5/9 $109.22)
+$18,052
