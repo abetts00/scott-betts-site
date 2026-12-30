@@ -1,27 +1,27 @@
-REDWHITE N GOO 2026-12-27 race 6
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=NFLD&date=20261227&race=6&cardid=6&key=f1836af079637dce77a729293f59a738&source=stable
+BLUEBIRD REVIVAL 2026-12-29 race 11
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261229&race=11&cardid=5&key=201abb299f5de6787d59514a27f12a7e&source=stable
 
-Race #6 at Northfield Park on December 27th, 2026
-Northfield Park - December 27th, 2026 - Race #6 - Late Betting
-Purchase the video replay of this race (TrackMaster Race Replays account required)
+Race #11 at The Meadows on December 29th, 2026
+The Meadows - December 29th, 2026 - Race #11 - Early Betting
+No video replay for this race available
 Distance
 1 mile
 Gait
 Trot
 Purse
-$15,000
+$8,000
 Class
-NW2000PSLC
+NW3000L4
 CR
-86
+83
 Off Time
-8:06 PM
+4:30 PM
 Condition
 Fast
 Temp
-42
+39
 Variant
--4
+9
 P#
 Horse
 PP
@@ -44,159 +44,181 @@ Pace 1
 Pace 2
 Pace 3
 Pace 4
-7
-Grizz Wyllie
-7
-2-1½
-2-1¼
+2
+You Found Out
+2
+2-1¾
 3-1¼
-2-1¼
+2-1½
+2-1½
 1-¾
-1:55.1
-29.1
-7.50
-L
-Merriman, Aaron
-Yoder, Johnny
-92
-94
-82
-93
+1:56.0
+30.2
+4.30
+Shaw, Christopher
+Brown, Ashley
+86
+96
 100
-5
-Magical Journey
-5
-1-1½
-1-1¼
-1-1¼
-1-1¼
-2-¾
-1:55.2
-29.3
-2.10
-L
-†
-Sugg, Kurt
-Miller, Edward
-89
-97
-79
-90
-89
-2
-Wiley Resources
-2
-4-5
-5-4¼
-4-3
-4-3
-3-5½
-1:56.1
-29.4
-14.90
-Ciocca, John Jr
-Miller, Daniel
-84
-78
-82
-95
-82
-8
-Starlit Rambo
-8
-8-10
-8-8¾
-7-5
-6-4¼
-4-7½
-1:56.3
-29.4
-28.90
-L
-Rhoades, Braiden
-Presto, Brandon
 85
-60
-87
-109
-85
-4
-K J Todd
-4
-6-7½
-6-5½°
-6-3½°°
-5-4¼
-5-8
-1:56.4
-30.1
-4.10
-L
-†
-Lems, Christopher
-Hagerman, Herman
-81
-68
-87
-98
-74
-1
-Redwhite N Goo
-1
-3-3½
-3-2¼°
-2-1¼°
-3-3
-6-8¾
-1:57.0
-30.4
-*1.30
-L
-†
-Noble, Daniel
-Betts, Scott
-81
-84
-84
-94
-62
-3
-Fred's Dream Girl
-3
-5-6¼
-4-4¼°
-5-3°
-7-4¾
-7-10¼
-1:57.1
-30.4
-18.80
-L
-Irvine, Justin
-Kreiser, Cory
-80
-73
-87
-95
-63
-6
-Bjornsson
-6
-7-8¾
-7-7½
-x8x-10
-8-21¾
-8-33¾
-2:02.0
-34.1
-59.60
-L
-Farmer, Wyatt
-Rickert, Andy
-57
 64
+5
+Bridgeoverbroadway
+5
+1-1¾
+1-ns
+1-1½
+1-1½
+2-¾
+1:56.1
+31.0
+7.40
+L
+†
+Macdonald, Anthony
+Twaddle, Timothy
 85
+103
+97
+85
+54
+6
+Rose Run Yankee
+6
+6-6¾
+6i-4½
+4-4¼
+4-3½
+3-1¼
+1:56.1
+30.1
+19.80
+L
+†
+Palone, David
+Palone, Michael
+$10,000
+86
+77
+108
+88
+70
+1
+Wistful Blue Chip
+1
+7-8¼
+7-6
+5-5½
+3-3
+4-3½
+1:56.3
+30.2
+2.70
+†
+Zendt, Brian
+Mullett, Justin
+82
+70
+106
+88
+65
+7
+Unique Wedding
+7
+3-2¼°
+2-ns°
+3-2¾
+5-4
+5-4¾
+1:57.0
+31.1
+20.20
+L
+†
+Indof, Jeremy
+Stillings, Tyler
+©$12,000
+82
+95
+107
+76
+50
+9
+Buck Nome
+9
+9-11¼
+9-9¾
+7-7¾°
+6-6½
+6-4¾
+1:57.0
+30.1
+99.70
+L
+†
+Kahrig, Spencer
+Kahrig, Dana
+83
+59
+106
+96
+71
+4
+Bluebird Revival
+4
+5-5¼
+5-3¼
+6-7¼
+7-7
+7-11¾
+1:58.2
+31.3
+*1.60
+Wrenn, Ronnie Jr
+Betts, Scott
+74
+82
+105
+70
+40
+8
+Hercules
+8
+8-9¾
+8-8½
+8-10¼
+8-11
+8-14
+1:58.4
+31.3
+40.80
+L
+Walters, Justin
+Yoder, Johnny
+74
+66
+105
 81
+44
+3
+Top Me Off
+3
+4-3½
+4x-2¾°
+x9-18¼
+9-21
+9-30¾
+2:02.1
+33.1
+7.00
+L
+Plano, Luke
+Plano, Luke
+55
+89
+101
+24
+8
 1st Call
 2nd Call
 3rd Call
@@ -206,17 +228,17 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-28.1
-57.3
-1:25.4
-1:55.1
+28.0
+56.4
+1:25.1
+1:56.0
 Splits
-28.1
-29.2
-28.1
-29.2
+28.0
+28.4
+28.2
+30.4
 Winner
-#7 Grizz Wyllie (6, G, Father Patrick - Southern Senorita - Yankee Paco)
+#2 You Found Out (5, G, Cantab Hall - Fortunes Of Fables - Muscle Hill)
 Scratches
 None
 P#
@@ -224,28 +246,31 @@ Horse
 Win
 Place
 Show
-7
-Grizz Wyllie
-17.00
-8.20
-4.40
-5
-Magical Journey
-4.00
-3.40
 2
-Wiley Resources
+You Found Out
+10.60
 5.40
-WPS Pool $18,823
+3.40
+5
+Bridgeoverbroadway
+7.00
+5.00
+6
+Rose Run Yankee
+7.80
+WPS Pool $11,939
 Wager
 Payoff
 Pool
 Exacta
-(7/5 $29.70)
-$22,301
+(2/5 $49.80)
+$13,918
 Trifecta
-(7/5/2 $135.70)
-$30,361
-Pick Three-Pick 3
-(4/6/7 $85.60)
-$6,406
+(2/5/6 $443.00)
+$9,173
+20 Cent Superfecta
+(2/5/6/1 $122.64)
+$6,423
+Rolling Double-Daily Double
+(1/2 $14.80)
+$1,536
