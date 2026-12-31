@@ -1,27 +1,27 @@
-BLUEBIRD REVIVAL 2026-12-29 race 11
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261229&race=11&cardid=5&key=201abb299f5de6787d59514a27f12a7e&source=stable
+LOOKS LIKE MONI 2026-12-30 race 4
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261230&race=4&cardid=5&key=d9b107680224f178d81705e11416f4e9&source=stable
 
-Race #11 at The Meadows on December 29th, 2026
-The Meadows - December 29th, 2026 - Race #11 - Early Betting
+Race #4 at The Meadows on December 30th, 2026
+The Meadows - December 30th, 2026 - Race #4 - Early Betting
 No video replay for this race available
 Distance
 1 mile
 Gait
 Trot
 Purse
-$8,000
+$20,000
 Class
-NW3000L4
+OPEN HCP
 CR
-83
+93
 Off Time
-4:30 PM
+2:06 PM
 Condition
 Fast
 Temp
-39
+40
 Variant
-9
+-1
 P#
 Horse
 PP
@@ -44,181 +44,141 @@ Pace 1
 Pace 2
 Pace 3
 Pace 4
-2
-You Found Out
-2
-2-1¾
-3-1¼
-2-1½
-2-1½
-1-¾
-1:56.0
-30.2
-4.30
-Shaw, Christopher
-Brown, Ashley
-86
-96
-100
-85
-64
-5
-Bridgeoverbroadway
-5
-1-1¾
-1-ns
+4
+Winslow
+4
 1-1½
 1-1½
-2-¾
-1:56.1
-31.0
-7.40
+1-1½
+1-1½
+1-½
+1:52.4
+29.2
+*0.70
 L
-†
-Macdonald, Anthony
-Twaddle, Timothy
-85
-103
-97
-85
-54
-6
-Rose Run Yankee
-6
-6-6¾
-6i-4½
-4-4¼
-4-3½
-3-1¼
-1:56.1
-30.1
-19.80
-L
-†
-Palone, David
-Palone, Michael
-$10,000
-86
-77
-108
-88
-70
-1
-Wistful Blue Chip
-1
-7-8¼
-7-6
-5-5½
-3-3
-4-3½
-1:56.3
-30.2
-2.70
-†
-Zendt, Brian
-Mullett, Justin
-82
-70
-106
-88
-65
-7
-Unique Wedding
-7
-3-2¼°
-2-ns°
-3-2¾
-5-4
-5-4¾
-1:57.0
-31.1
-20.20
-L
-†
-Indof, Jeremy
-Stillings, Tyler
-©$12,000
-82
-95
-107
-76
-50
-9
-Buck Nome
-9
-9-11¼
-9-9¾
-7-7¾°
-6-6½
-6-4¾
-1:57.0
-30.1
-99.70
-L
-†
-Kahrig, Spencer
+Merriman, Aaron
 Kahrig, Dana
-83
-59
-106
-96
-71
-4
-Bluebird Revival
-4
-5-5¼
-5-3¼
-6-7¼
-7-7
-7-11¾
-1:58.2
-31.3
-*1.60
+92
+113
+92
+88
+76
+5
+Prince Of Honor
+5
+2-1½
+2-1½
+2-1½
+2-1½
+2-½
+1:52.4
+29.1
+1.50
+L
 Wrenn, Ronnie Jr
-Betts, Scott
-74
-82
-105
-70
-40
-8
-Hercules
-8
-8-9¾
-8-8½
-8-10¼
-8-11
-8-14
-1:58.4
-31.3
-40.80
+Burke, Ronald
+92
+107
+92
+88
+80
+6
+Good Feeln To Know
+6
+3-3
+3-3
+3-3
+3-3¼
+3-2½
+1:53.1
+29.1
+7.60
 L
 Walters, Justin
-Yoder, Johnny
-74
-66
-105
-81
-44
-3
-Top Me Off
-3
-4-3½
-4x-2¾°
-x9-18¼
-9-21
-9-30¾
-2:02.1
-33.1
-7.00
-L
-Plano, Luke
-Plano, Luke
-55
+Hercules, James Jr
+91
+102
+93
 89
-101
-24
-8
+79
+1
+Looks Like Moni
+1
+4-4½
+4-4½
+4-4¼
+4-4¾
+4-4¾
+1:53.4
+29.2
+52.70
+L
+†
+Jenson, Brady
+Betts, Scott
+87
+95
+92
+89
+74
+7
+Wild Bill Kelso
+7
+7-9
+7-9
+6-7¼
+6-7
+5-6
+1:54.0
+29.1
+10.70
+L
+Palone, David
+Presto, Brandon
+87
+78
+93
+96
+82
+2
+Big Boy Ernest
+2
+5-6
+5-6
+5-5¾
+5-6
+6-6
+1:54.0
+29.2
+46.90
+L
+†
+Irvine, Justin
+Parker, Norm
+86
+89
+92
+89
+75
+3
+Channing
+3
+6-7½
+6-7½
+7-8¼
+7-8¼
+7-11¼
+1:55.0
+30.0
+81.90
+†
+Warren, Ridge
+Burke, Ronald
+81
+83
+92
+85
+64
 1st Call
 2nd Call
 3rd Call
@@ -228,17 +188,17 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-28.0
-56.4
-1:25.1
-1:56.0
+27.0
+55.3
+1:23.2
+1:52.4
 Splits
-28.0
-28.4
-28.2
-30.4
+27.0
+28.3
+27.4
+29.2
 Winner
-#2 You Found Out (5, G, Cantab Hall - Fortunes Of Fables - Muscle Hill)
+#4 Winslow (5, G, Swan For All - Allie Labrook - Here Comes Herbie)
 Scratches
 None
 P#
@@ -246,31 +206,34 @@ Horse
 Win
 Place
 Show
-2
-You Found Out
-10.60
-5.40
+4
+Winslow
 3.40
+2.40
+2.10
 5
-Bridgeoverbroadway
-7.00
-5.00
+Prince Of Honor
+2.20
+2.10
 6
-Rose Run Yankee
-7.80
-WPS Pool $11,939
+Good Feeln To Know
+2.60
+WPS Pool $19,673
 Wager
 Payoff
 Pool
 Exacta
-(2/5 $49.80)
-$13,918
+(4/5 $5.20)
+$22,124
 Trifecta
-(2/5/6 $443.00)
-$9,173
+(4/5/6 $8.80)
+$16,551
 20 Cent Superfecta
-(2/5/6/1 $122.64)
-$6,423
+(4/5/6/1 $3.30)
+$13,979
 Rolling Double-Daily Double
-(1/2 $14.80)
-$1,536
+(3/4 $11.40)
+$1,942
+50 Cent Pick-4-Pick 4
+(6/7/3/4 $3.85)
+$10,326
