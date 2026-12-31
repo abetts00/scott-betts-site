@@ -1,27 +1,27 @@
-LOOKS LIKE MONI 2026-12-30 race 4
-http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=MEA&date=20261230&race=4&cardid=5&key=d9b107680224f178d81705e11416f4e9&source=stable
+FOX VALLEY NAUTICA 2026-12-30 race 11
+http://www.trackmaster.com/cgi-bin/hchxml2html.cgi?track=NFLD&date=20261230&race=11&cardid=6&key=34b2a81de32f4c2cf85eadbbfe972c74&source=stable
 
-Race #4 at The Meadows on December 30th, 2026
-The Meadows - December 30th, 2026 - Race #4 - Early Betting
-No video replay for this race available
+Race #11 at Northfield Park on December 30th, 2026
+Northfield Park - December 30th, 2026 - Race #11 - Late Betting
+Purchase the video replay of this race (TrackMaster Race Replays account required)
 Distance
 1 mile
 Gait
 Trot
 Purse
-$20,000
+$7,000
 Class
-OPEN HCP
+NW750PSLC
 CR
-93
+76
 Off Time
-2:06 PM
+10:12 PM
 Condition
 Fast
 Temp
-40
+32
 Variant
--1
+-2
 P#
 Horse
 PP
@@ -44,141 +44,154 @@ Pace 1
 Pace 2
 Pace 3
 Pace 4
-4
-Winslow
-4
-1-1½
-1-1½
-1-1½
-1-1½
-1-½
-1:52.4
-29.2
-*0.70
-L
-Merriman, Aaron
-Kahrig, Dana
-92
-113
-92
-88
-76
 5
-Prince Of Honor
+Sister Sadie
 5
-2-1½
-2-1½
-2-1½
-2-1½
-2-½
-1:52.4
-29.1
-1.50
+1-¾°°
+1-1¼
+1-3
+1-3½
+1-5¼
+1:57.4
+30.3
+5.90
 L
-Wrenn, Ronnie Jr
-Burke, Ronald
-92
-107
-92
-88
-80
-6
-Good Feeln To Know
-6
-3-3
-3-3
-3-3
-3-3¼
-3-2½
-1:53.1
-29.1
-7.60
-L
-Walters, Justin
-Hercules, James Jr
-91
-102
-93
-89
-79
-1
-Looks Like Moni
-1
-4-4½
-4-4½
-4-4¼
-4-4¾
-4-4¾
-1:53.4
-29.2
-52.70
-L
-†
-Jenson, Brady
-Betts, Scott
-87
-95
-92
-89
-74
-7
-Wild Bill Kelso
-7
-7-9
-7-9
-6-7¼
-6-7
-5-6
-1:54.0
-29.1
-10.70
-L
-Palone, David
-Presto, Brandon
-87
-78
-93
-96
-82
-2
-Big Boy Ernest
-2
-5-6
-5-6
-5-5¾
-5-6
-6-6
-1:54.0
-29.2
-46.90
-L
-†
 Irvine, Justin
-Parker, Norm
-86
-89
-92
-89
-75
-3
-Channing
-3
-6-7½
-6-7½
-7-8¼
-7-8¼
-7-11¼
-1:55.0
-30.0
-81.90
+Stratton, Peter
+79
+100
+77
+68
+70
+8
+Meadowbranch Noble
+8
+7-7¼
+6-3½°
+6-7¼°°
+2-3½
+2-5¼
+1:58.4
+30.1
+*1.40
+L
 †
-Warren, Ridge
-Burke, Ronald
+Lems, Christopher
+Ebersole, Jeffrey
+76
+74
+95
+56
 81
+2
+Dwight Hanover
+2
+2-¾°
+3-1½
+2-3
+3-5
+3-7¼
+1:59.1
+31.2
+9.20
+L
+Day, James
+Kina, Cameron
+72
+97
+74
+63
+53
+1
+Dony Diego
+1
+3-1¼
+5-3
+4-5½
+4-7
+4-8¼
+1:59.2
+31.1
+28.60
+L
+Detweiler, Kevin
+Wagler, Joseph
+71
+95
+70
+59
+59
+4
+Capella Star
+4
+6-6
+7-4½
+7-8
+6-9½
+5-11¾
+2:00.1
+31.2
+32.20
+Miller, Lavern
+Miller, Lavern
+67
+76
 83
-92
+55
+55
+7
+Swan On A Mission
+7
+4-2½
+2-1¼°
+3-4½°
+5-8¼
+6-12
+2:00.1
+32.0
+2.30
+L
+†
+Tharps, Thomas Jr
+Clabaugh, Larry
+69
+93
 85
-64
+57
+42
+3
+Fox Valley Nautica
+3
+5-4
+4-2¾°
+5-6¾°
+7-10½
+7-14
+2:00.3
+32.0
+15.70
+L
+†
+Tharps, Devon
+Betts, Scott
+65
+85
+83
+53
+42
+6
+Turbochargedpete
+6
+x8x-ds
+x8-ds
+x8-ds
+8-ds
+8-ds
+5.80
+L
+†
+Merriman, Aaron
+Rhoades, Bill
 1st Call
 2nd Call
 3rd Call
@@ -188,17 +201,17 @@ Finish
 3rd Frac
 Final Frac
 Race Times
-27.0
-55.3
-1:23.2
-1:52.4
+28.1
+57.4
+1:27.1
+1:57.4
 Splits
-27.0
-28.3
-27.4
+28.1
+29.3
 29.2
+30.3
 Winner
-#4 Winslow (5, G, Swan For All - Allie Labrook - Here Comes Herbie)
+#5 Sister Sadie (4, M, Pastor Stephen - Tenacious Seelster - Trixton)
 Scratches
 None
 P#
@@ -206,34 +219,28 @@ Horse
 Win
 Place
 Show
-4
-Winslow
-3.40
-2.40
-2.10
 5
-Prince Of Honor
-2.20
-2.10
-6
-Good Feeln To Know
-2.60
-WPS Pool $19,673
+Sister Sadie
+13.80
+4.60
+4.00
+8
+Meadowbranch Noble
+3.20
+2.40
+2
+Dwight Hanover
+4.20
+WPS Pool $22,115
 Wager
 Payoff
 Pool
 Exacta
-(4/5 $5.20)
-$22,124
+(5/8 $32.40)
+$22,411
 Trifecta
-(4/5/6 $8.80)
-$16,551
-20 Cent Superfecta
-(4/5/6/1 $3.30)
-$13,979
-Rolling Double-Daily Double
-(3/4 $11.40)
-$1,942
-50 Cent Pick-4-Pick 4
-(6/7/3/4 $3.85)
-$10,326
+(5/8/2 $134.90)
+$27,593
+Pick Three-Pick 3
+(4/4/5 $36.10)
+$6,447
